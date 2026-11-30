@@ -1,0 +1,296 @@
+{
+  "id": "weekly-2026-11-23",
+  "kind": "weekly",
+  "account": "muku_sns",
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "calendarEnd": "2026-11-29",
+  "calendarExpectedDays": 7,
+  "acquiredAt": "2026-11-30T00:02:19Z",
+  "days": 7,
+  "expectedDays": 7,
+  "provisional": false,
+  "totals": {
+    "impressions": 88244,
+    "engagements": 1398,
+    "bookmarks": 295,
+    "follows": 99,
+    "unfollows": 13,
+    "profile": 228,
+    "likes": 677,
+    "replies": 25,
+    "reposts": 146
+  },
+  "previous": {
+    "start": "2026-11-16",
+    "end": "2026-11-22",
+    "days": 7,
+    "totals": {
+      "impressions": 107970,
+      "engagements": 1223,
+      "bookmarks": 250,
+      "follows": 45,
+      "unfollows": 12,
+      "profile": 169,
+      "likes": 637,
+      "replies": 43,
+      "reposts": 102
+    }
+  },
+  "matchedComparison": null,
+  "dailySeries": [
+    {
+      "date": "2026-11-23",
+      "impressions": 16025,
+      "engagements": 224,
+      "bookmarks": 32,
+      "follows": 30,
+      "unfollows": 5,
+      "profile": 57,
+      "likes": 109,
+      "replies": 2,
+      "reposts": 22
+    },
+    {
+      "date": "2026-11-24",
+      "impressions": 18854,
+      "engagements": 342,
+      "bookmarks": 108,
+      "follows": 23,
+      "unfollows": 2,
+      "profile": 54,
+      "likes": 136,
+      "replies": 4,
+      "reposts": 28
+    },
+    {
+      "date": "2026-11-25",
+      "impressions": 21181,
+      "engagements": 367,
+      "bookmarks": 89,
+      "follows": 22,
+      "unfollows": 2,
+      "profile": 48,
+      "likes": 184,
+      "replies": 9,
+      "reposts": 29
+    },
+    {
+      "date": "2026-11-26",
+      "impressions": 12013,
+      "engagements": 143,
+      "bookmarks": 34,
+      "follows": 9,
+      "unfollows": 0,
+      "profile": 24,
+      "likes": 64,
+      "replies": 4,
+      "reposts": 15
+    },
+    {
+      "date": "2026-11-27",
+      "impressions": 4999,
+      "engagements": 73,
+      "bookmarks": 5,
+      "follows": 5,
+      "unfollows": 1,
+      "profile": 6,
+      "likes": 46,
+      "replies": 2,
+      "reposts": 14
+    },
+    {
+      "date": "2026-11-28",
+      "impressions": 6753,
+      "engagements": 113,
+      "bookmarks": 11,
+      "follows": 4,
+      "unfollows": 1,
+      "profile": 16,
+      "likes": 66,
+      "replies": 1,
+      "reposts": 16
+    },
+    {
+      "date": "2026-11-29",
+      "impressions": 8419,
+      "engagements": 136,
+      "bookmarks": 16,
+      "follows": 6,
+      "unfollows": 2,
+      "profile": 23,
+      "likes": 72,
+      "replies": 3,
+      "reposts": 22
+    }
+  ],
+  "nextAction": "地形データ→Blender→AI仕上げを3工程で示す短尺を1本試し、公開24時間後の保存率とフォローを記録する。",
+  "notes": [
+    "日別実績は対象11/23〜11/29、前週11/16〜11/22が各7/7日。表示88,244（前週比-18.3%）、保存295（+18.0%）、新規フォロー99（+120.0%）。",
+    "新規99−解除13＝純増86。前週は45−12＝33。表示減とフォロー増は同時に観測されたが原因は未確定。",
+    "投稿別は投稿日で抽出した累積値で、日別活動とは別集計。公開からの経過時間も異なる。CSVの日付を保持し、架空のJST補正はしていない。"
+  ],
+  "insights": {
+    "observations": [
+      {
+        "title": "表示減、保存とフォロー増",
+        "detail": "表示107,970→88,244（-18.3%）、保存250→295（+18.0%）、新規フォロー45→99（+120.0%）。保存/表示は0.232%→0.334%。7日間同士の観測であり因果説明ではない。",
+        "sources": []
+      },
+      {
+        "title": "地形制作例が対象投稿の保存上位",
+        "detail": "中岳の地形→Blender→AI変換の投稿は表示13,974・保存126・フォロー12。祇園の制作例は表示13,392・保存31。取得時点の累積値で、同じ観測年齢の比較ではない。",
+        "sources": [
+          "https://x.com/muku_sns/status/2125210894900805942",
+          "https://x.com/muku_sns/status/2125038999417078151"
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "title": "工程を添えると再現用途が伝わるか",
+        "detail": "地形データとカメラ経路を示す内容は鑑賞以外の保存理由になり得る。ただし今回の保存増やフォロー増をこの投稿の効果と断定できない。",
+        "sources": [
+          "https://x.com/muku_sns/status/2125210894900805942"
+        ]
+      }
+    ],
+    "experiments": [
+      {
+        "title": "1地点・3工程・24時間で検証",
+        "detail": "公開地形データ＋Blender＋AI仕上げで1地点の短尺を作る案。冒頭に完成映像、続けて地形・カメラ経路・仕上げを同じ構図で3分割。出典と変形し得る細部を明記。未実施案であり制作・投稿は別途判断。",
+        "sources": [
+          "https://x.com/muku_sns/status/2125210894900805942"
+        ],
+        "metric": "公開24時間後の表示、保存/表示、投稿起点フォロー。累積値の年齢差比較を避ける。"
+      },
+      {
+        "title": "制作手順の「変えてよい1か所」を明示",
+        "detail": "自作の地形→AI仕上げ紹介に、変更するカメラ経路1か所と結果の違いを並べる案。競合の衣装プロンプトにある編集箇所の明示を、文章コピーではなく自分の制作工程に応用する未実施実験。",
+        "sources": [
+          "https://x.com/nono_chi55/status/2126979495223549996"
+        ],
+        "metric": "公開24時間後の保存/表示と質問内容を、従来の説明型と記録比較する。投稿年齢をそろえる。"
+      }
+    ]
+  },
+  "competitorResearch": {
+    "observedAt": "2026-11-30T00:10:00.134Z",
+    "summary": "同期間の個人制作2作者・4投稿を選抜。同作者の小さい反応例も併記し、平均や成長因果とは区別する。",
+    "scope": "2026-11-23〜2026-11-29 JST。公開X投稿のみ。公式・成人向けを除外。",
+    "findings": [
+      "元絵から動作1つを足す案と、編集箇所を明示するプロンプト案を確認。本人の地形制作例とは別の表現実験として使う。",
+      "同作者の公開値が小さい投稿も併記。選抜例から動画化・プロンプト公開の効果やアカウント全体の成長は推定しない。"
+    ],
+    "limitations": "検索で選抜した2作者4投稿であり全投稿の調査ではない。フォロワー規模と露出条件は未統制。公開後の経過時間・形式・PRの有無が違い、平均・成長率・因果は推定不可。公開指標は取得時点の累積値。映像の細部と工程は本人説明で、制作再現は未実施。保存等が画面で確認できない場合はnull。",
+    "examples": [
+      {
+        "author": "spika0701",
+        "title": "オリキャラの静止世界を短いAI動画へ",
+        "url": "https://x.com/spika0701/status/2126626300731556025",
+        "date": "2026-11-28",
+        "summary": "作者は既存イラストの世界を動かした初挑戦と説明。実画面にはGrok Imagineの作成表示あり。",
+        "takeaway": "キャラ1体・動作1つに絞り、元絵と動いた結果を並べる実験にする。",
+        "views": 1069,
+        "likes": 61,
+        "bookmarks": null,
+        "observedAt": "2026-11-30T00:10:00.134Z",
+        "format": "短尺動画",
+        "postType": "原投稿",
+        "eligibility": "個人の非アダルト制作例。保存はUIで数値確認できずnull。",
+        "verification": "Grok CLIで発見後、対象IDに一致する元投稿のtime・本文・公開指標グループを実画面照合。引用先の指標は除外。映像の制作手順・成果は作者説明であり再現未実施。画面に出ない指標はnull。"
+      },
+      {
+        "author": "spika0701",
+        "title": "同作者の低表示例：静止画の作品紹介",
+        "url": "https://x.com/spika0701/status/2126891903626916300",
+        "date": "2026-11-29",
+        "summary": "同じオリキャラのイベント参加イラスト。表示388・いいね44は動画例より小さいが、保存1は動画のUI欠測と比較しない。",
+        "takeaway": "同作者でも形式と公開年齢が異なる。動画化の効果をこの差から断定しない。",
+        "views": 388,
+        "likes": 44,
+        "bookmarks": 1,
+        "observedAt": "2026-11-30T00:10:00.134Z",
+        "format": "静止画",
+        "postType": "原投稿",
+        "eligibility": "同作者の低反応対照。全投稿平均ではない。",
+        "verification": "Grok CLIで発見後、対象IDに一致する元投稿のtime・本文・公開指標グループを実画面照合。引用先の指標は除外。映像の制作手順・成果は作者説明であり再現未実施。画面に出ない指標はnull。"
+      },
+      {
+        "author": "nono_chi55",
+        "title": "衣装プロンプトと背景を外す編集箇所",
+        "url": "https://x.com/nono_chi55/status/2126979495223549996",
+        "date": "2026-11-29",
+        "summary": "衣装の生成プロンプトに加え、背景不要時に消す文の開始位置を案内。イベント告知も同じ投稿に含む。",
+        "takeaway": "プロンプトの長さより、どこを変えると何が変わるかを1行で示す実験を借りる。",
+        "views": 3861,
+        "likes": 73,
+        "bookmarks": 10,
+        "observedAt": "2026-11-30T00:10:00.134Z",
+        "format": "画像＋プロンプト",
+        "postType": "原投稿",
+        "eligibility": "個人の非アダルト衣装制作例。文面転載や画像流用はしない。",
+        "verification": "Grok CLIで発見後、対象IDに一致する元投稿のtime・本文・公開指標グループを実画面照合。引用先の指標は除外。映像の制作手順・成果は作者説明であり再現未実施。画面に出ない指標はnull。"
+      },
+      {
+        "author": "nono_chi55",
+        "title": "同作者の低反応例：午前の1枚",
+        "url": "https://x.com/nono_chi55/status/2126843586993963200",
+        "date": "2026-11-29",
+        "summary": "画像と短い挨拶、SFW表記を確認。表示329・いいね16・保存1。全文プロンプトの投稿より小さい公開値。",
+        "takeaway": "朝夜、投稿内容、公開年齢が違うため、プロンプト有無の効果や最適時刻とは呼ばない。",
+        "views": 329,
+        "likes": 16,
+        "bookmarks": 1,
+        "observedAt": "2026-11-30T00:10:00.134Z",
+        "format": "静止画＋短文",
+        "postType": "原投稿",
+        "eligibility": "同作者の低反応対照。選抜標本。",
+        "verification": "Grok CLIで発見後、対象IDに一致する元投稿のtime・本文・公開指標グループを実画面照合。引用先の指標は除外。映像の制作手順・成果は作者説明であり再現未実施。画面に出ない指標はnull。"
+      }
+    ]
+  },
+  "postCount": 45,
+  "topPosts": [
+    {
+      "date": "2026-11-24",
+      "text": "国土地理院の標高データで中岳の地形をBlenderに組んで、AIで実写風に変換して、飛ばしました。ぜんぶmuseにお願いしたので、自分ではBlenderを一切開いていません。 草千里の草原をすれすれに飛んで、斜面を一気に登って、火口の縁を越えて、最後は火口湖にざぶーん、まで28秒。",
+      "url": "https://x.com/muku_sns/status/2125210894900805942",
+      "impressions": 13974,
+      "bookmarks": 126,
+      "follows": 12
+    },
+    {
+      "date": "2026-11-24",
+      "text": "旅行行けてない人必見！ 行かずに歩く、祇園。3D都市データで街を組んで、AIで実写化して、後ろ姿で歩かせてみた28秒。窓や看板などの細部はAI作画で、実物と違う場合があります。 データ出典：PLATEAU（国土交通省）／制作：muse",
+      "url": "https://x.com/muku_sns/status/2125038999417078151",
+      "impressions": 13392,
+      "bookmarks": 31,
+      "follows": 7
+    },
+    {
+      "date": "2026-11-23",
+      "text": "Gemini4 Neon×Blender5.3が驚き‼️ スピードも速いしクオリティも！ 実写にしてないのにここまでリアルになるのすげー。 🔸物体 1,436個／ポリゴン 約3万 🔸改札6台（3番だけICが光って扉が開く） 🔸27段のエスカレーターが実際に動く 🔸電車は4両・約80m、ブレーキで減速して停車",
+      "url": "https://x.com/muku_sns/status/2124661288118980876",
+      "impressions": 2572,
+      "bookmarks": 18,
+      "follows": 2
+    },
+    {
+      "date": "2026-11-24",
+      "text": "【Google ColabのGPU × Omniで、\"架空のラーメン横丁\"作ってみた】 Google AI Ultraには毎月2,000CUのColab枠が付いてます。 ・ColabのGPUで3Dの下絵を描く（1コマ約8秒） ・Omniで実写に変換（10秒で30クレジット） ・カメラワークは自分で設計したまま😳",
+      "url": "https://x.com/muku_sns/status/2125151923930353685",
+      "impressions": 1962,
+      "bookmarks": 17,
+      "follows": 0
+    },
+    {
+      "date": "2026-11-25",
+      "text": "止まらない、24秒。 新幹線と並走して追い越して、そのまま富士山の頂上まで一気に駆け抜けるFPVを、国土地理院の標高データとAIで作りました。 昨日の動画かなり反響だったのでこのドローンの凄まじいカメラワークを是非。 データ出典：国土地理院／制作：muse",
+      "url": "https://x.com/muku_sns/status/2125551463070113888",
+      "impressions": 2417,
+      "bookmarks": 12,
+      "follows": 2
+    }
+  ]
+}
