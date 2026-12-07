@@ -1,0 +1,284 @@
+{
+  "id": "weekly-2026-11-30",
+  "kind": "weekly",
+  "account": "muku_sns",
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "calendarEnd": "2026-12-06",
+  "calendarExpectedDays": 7,
+  "acquiredAt": "2026-12-07T00:02:38.264Z",
+  "days": 7,
+  "expectedDays": 7,
+  "provisional": false,
+  "totals": {
+    "impressions": 51994,
+    "engagements": 729,
+    "bookmarks": 107,
+    "follows": 25,
+    "unfollows": 13,
+    "profile": 92,
+    "likes": 412,
+    "replies": 6,
+    "reposts": 108
+  },
+  "previous": {
+    "start": "2026-11-23",
+    "end": "2026-11-29",
+    "days": 7,
+    "totals": {
+      "impressions": 88244,
+      "engagements": 1398,
+      "bookmarks": 295,
+      "follows": 99,
+      "unfollows": 13,
+      "profile": 228,
+      "likes": 677,
+      "replies": 25,
+      "reposts": 146
+    }
+  },
+  "matchedComparison": null,
+  "dailySeries": [
+    {
+      "date": "2026-11-30",
+      "impressions": 16978,
+      "engagements": 191,
+      "bookmarks": 41,
+      "follows": 9,
+      "unfollows": 2,
+      "profile": 19,
+      "likes": 100,
+      "replies": 2,
+      "reposts": 28
+    },
+    {
+      "date": "2026-12-01",
+      "impressions": 7677,
+      "engagements": 96,
+      "bookmarks": 18,
+      "follows": 5,
+      "unfollows": 4,
+      "profile": 12,
+      "likes": 55,
+      "replies": 0,
+      "reposts": 11
+    },
+    {
+      "date": "2026-12-02",
+      "impressions": 6348,
+      "engagements": 82,
+      "bookmarks": 13,
+      "follows": 4,
+      "unfollows": 2,
+      "profile": 13,
+      "likes": 40,
+      "replies": 2,
+      "reposts": 13
+    },
+    {
+      "date": "2026-12-03",
+      "impressions": 5407,
+      "engagements": 110,
+      "bookmarks": 14,
+      "follows": 3,
+      "unfollows": 2,
+      "profile": 14,
+      "likes": 62,
+      "replies": 0,
+      "reposts": 18
+    },
+    {
+      "date": "2026-12-04",
+      "impressions": 5179,
+      "engagements": 85,
+      "bookmarks": 11,
+      "follows": 1,
+      "unfollows": 0,
+      "profile": 12,
+      "likes": 52,
+      "replies": 0,
+      "reposts": 10
+    },
+    {
+      "date": "2026-12-05",
+      "impressions": 4346,
+      "engagements": 76,
+      "bookmarks": 6,
+      "follows": 1,
+      "unfollows": 2,
+      "profile": 12,
+      "likes": 45,
+      "replies": 0,
+      "reposts": 13
+    },
+    {
+      "date": "2026-12-06",
+      "impressions": 6059,
+      "engagements": 89,
+      "bookmarks": 4,
+      "follows": 2,
+      "unfollows": 1,
+      "profile": 10,
+      "likes": 58,
+      "replies": 2,
+      "reposts": 15
+    }
+  ],
+  "nextAction": "既存の浅草映像で「完成29秒→開始画像8枚→つなぎ方」の解説1本を試し、公開24時間後の保存率を記録する。",
+  "notes": [
+    "日別活動は11/30〜12/6の7/7日、前週11/23〜11/29も7/7日。4Wを指定したOverviewとContentを別々に取得。日付のみのCSVは元の暦日を維持。",
+    "表示51,994（前週88,244、−41.1%）、保存107（295、−63.7%）、エンゲージメント729（1,398、−47.9%）。加重エンゲージメント率1.40%（前週1.58%）。",
+    "新規フォロー25、解除13、差引12。前週は新規99、解除13、差引86。プロフィールアクセス92（前週228）。フォロー減の原因は未確定。",
+    "対象週に公開された投稿27件のうち、保存上位は浅草Flow13、道頓堀Flow12、棚田Blender11。投稿値は取得時点の累積値で、週内活動や同じ経過時間の比較ではない。"
+  ],
+  "insights": {
+    "observations": [
+      {
+        "title": "表示より保存の落ち込みが大きい",
+        "detail": "日別表示は−41.1%、保存は−63.7%。保存/表示は約0.334%から0.206%へ低下。新規フォローも99から25へ減った。投稿テーマや配信要因のどちらが原因かはこの集計だけでは分からない。",
+        "sources": []
+      },
+      {
+        "title": "上位には制作手順を添えた映像がある",
+        "detail": "保存上位は浅草Flow13、道頓堀Flow12、棚田Blender11。いずれも作品だけでなく制作工程を本文に含む。ただし保存上位5件内の観察であり、全投稿の勝率や因果ではない。",
+        "sources": [
+          "https://x.com/muku_sns/status/2127293566364098627",
+          "https://x.com/muku_sns/status/2128279699843682534"
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "title": "驚きに「持ち帰れる手順」を加える余地",
+        "detail": "制作手順付きの本人上位例と、構図条件・失敗談を添えた競合例から、視聴後に真似できる要素が保存動機になる可能性を考える。テーマ・露出・投稿年齢が違い、未検証の仮説。",
+        "sources": [
+          "https://x.com/muku_sns/status/2127293566364098627",
+          "https://x.com/Eris_Create_Lab/status/2129348222951014667",
+          "https://x.com/mihomiho2025/status/2129359018460389674"
+        ]
+      }
+    ],
+    "experiments": [
+      {
+        "title": "まず1本：浅草29秒を工程解説にする",
+        "detail": "既存映像を使い、完成映像→開始画像8枚→接続の指示の順で見せる。新規生成はせず、同じ作品に再現条件を添える実験。旅行気分を楽しむ人に加え、自分で街歩き動画を作りたい人が対象。",
+        "sources": [
+          "https://x.com/muku_sns/status/2127293566364098627"
+        ],
+        "metric": "公開24時間後の表示・保存・プロフィールアクセスを記録。保存/表示で追い、単発では因果を断定しない。"
+      },
+      {
+        "title": "次の候補：3Dカメラの失敗と修正を対比",
+        "detail": "棚田Blenderの同一シーンで、何が見づらかったか・カメラの何を変えたかを短く対比する。新しいモデル名より、修正で改善した見え方を主役にする。制作は別途実行時に検証する提案。",
+        "sources": [
+          "https://x.com/muku_sns/status/2128279699843682534",
+          "https://x.com/mihomiho2025/status/2129359018460389674"
+        ],
+        "metric": "同じ公開24時間時点の保存率と質問の内容。"
+      }
+    ]
+  },
+  "competitorResearch": {
+    "observedAt": "2026-12-07T00:06:21.683Z",
+    "summary": "同期間の公開制作例3件を照合。完成物と再現条件、失敗の修正、使う目的を結びつける切り口を検討する。",
+    "scope": "2026/11/30〜12/6 JST。AI画像・動画・3Dの非公式・非アダルト制作例をGrokで抽出。全投稿調査や無作為標本ではない。",
+    "findings": [
+      "画像は構図とキャラ参照の条件、動画はパンの失敗と編集、3Dは保存・再利用の目的が作者本文にある。",
+      "同作者の低反応候補は返信だけだったため、完成作品同士の比較には採用しなかった。"
+    ],
+    "limitations": "同作者の低反応な独立作品は今回確保できず。Grok候補の返信を作品の対照例にしない。アカウント規模は未照合で同規模とは扱わない。数値は観測時の累積値で全投稿平均・成長率・因果ではない。映像の全編再生・工程の再現は未実施。",
+    "examples": [
+      {
+        "author": "Eris_Create_Lab",
+        "title": "キャラ参照と2分割構図をセットで共有",
+        "url": "https://x.com/Eris_Create_Lab/status/2129348222951014667",
+        "date": "2026-12-06",
+        "summary": "作者は同じ人物・バイクを顔と全景で見せる開始画像用プロンプトを公開。",
+        "takeaway": "オリジナルキャラの顔と完成物を1枚で説明し、開始画像の設計条件を添える。",
+        "views": 3787,
+        "likes": 47,
+        "bookmarks": 13,
+        "observedAt": "2026-12-07T00:05:58.358Z",
+        "format": "AI画像＋プロンプト／自己引用",
+        "postType": "自己引用",
+        "eligibility": "非公式クリエイターの非アダルト制作事例。高反応の基準・規模条件は設けない。",
+        "verification": "Grokで発見後、対象IDの元投稿リンク・作者・本文・投稿日・同じarticleの公開指標をX実画面で照合。引用先や返信の指標は除外。制作工程・完成物は作者説明であり、再現・映像品質検証は未実施。画面で確認できない保存数はnull。"
+      },
+      {
+        "author": "mihomiho2025",
+        "title": "パンの実例を失敗談とともに図鑑化",
+        "url": "https://x.com/mihomiho2025/status/2129359018460389674",
+        "date": "2026-12-06",
+        "summary": "作者はAI動画のパンを例示し、短尺に動きを詰めすぎた失敗と素材のつなぎ直しを説明。",
+        "takeaway": "既存3D動画のカメラ移動を1つに絞り、失敗版と採用版を比較する。",
+        "views": 479,
+        "likes": 21,
+        "bookmarks": null,
+        "observedAt": "2026-12-07T00:06:09.117Z",
+        "format": "AI動画／オリジナル",
+        "postType": "オリジナル",
+        "eligibility": "非公式クリエイターの非アダルト制作事例。高反応の基準・規模条件は設けない。",
+        "verification": "Grokで発見後、対象IDの元投稿リンク・作者・本文・投稿日・同じarticleの公開指標をX実画面で照合。引用先や返信の指標は除外。制作工程・完成物は作者説明であり、再現・映像品質検証は未実施。画面で確認できない保存数はnull。"
+      },
+      {
+        "author": "AmirMushich",
+        "title": "故郷の保存という用途を持つ3D復元",
+        "url": "https://x.com/AmirMushich/status/2129277012355227671",
+        "date": "2026-12-06",
+        "summary": "作者はBlenderとCodexで旧市街の3D復元を制作中と説明。資料を使う工程と編集可能版の公開計画を添えている。",
+        "takeaway": "観光地の飛行映像に、何を資料にしたか・誰が再利用できるかを加える。",
+        "views": 8220,
+        "likes": 126,
+        "bookmarks": 54,
+        "observedAt": "2026-12-07T00:06:21.683Z",
+        "format": "Blender 3D／オリジナル",
+        "postType": "オリジナル",
+        "eligibility": "非公式クリエイターの非アダルト制作事例。高反応の基準・規模条件は設けない。",
+        "verification": "Grokで発見後、対象IDの元投稿リンク・作者・本文・投稿日・同じarticleの公開指標をX実画面で照合。引用先や返信の指標は除外。制作工程・完成物は作者説明であり、再現・映像品質検証は未実施。画面で確認できない保存数はnull。"
+      }
+    ]
+  },
+  "postCount": 27,
+  "topPosts": [
+    {
+      "date": "2026-11-30",
+      "text": "雷門をくぐって、浅草の夜を一気に飛び抜ける29秒。 これ、撮影もドローンもゼロです。 ぜんぶGoogle Flowだけで作りました🤖✨ ① Flowで「浅草の夜」の開始画像を8枚 ② 1枚ずつ4秒の動画に ③ AIエージェントが生成からつなぎまで全自動 行きたいけど行けてない人、",
+      "url": "https://x.com/muku_sns/status/2127293566364098627",
+      "impressions": 1616,
+      "bookmarks": 13,
+      "follows": 1
+    },
+    {
+      "date": "2026-11-30",
+      "text": "夜の道頓堀を、カメラが止まらず飛び続ける29秒。 撮影ゼロ。ぜんぶGoogle Flowだけで作りました🤖✨ ① Flowで「道頓堀の夜」の開始画像を8枚 ② 1枚ずつ4秒の動画にして ③ AIエージェントに、生成からつなぎまで丸投げ Geminiをチャットだけで使ってる人、 めちゃめちゃもったいないです。",
+      "url": "https://x.com/muku_sns/status/2127208568575406353",
+      "impressions": 1696,
+      "bookmarks": 12,
+      "follows": 1
+    },
+    {
+      "date": "2026-12-03",
+      "text": "や、やばばばばば… これ、撮影もしていないし、動画生成AIも使っていません。Gemini 4 Neonに頼んで、Blenderで1から作らせた3DCGです😳 【やったこと👇】 ①「夜明けの棚田を原付で走る20秒」とGemini 4 Neonに頼む ②AIがPythonでBlenderを動かして、棚田・バイク・人物・杉・霧を作る",
+      "url": "https://x.com/muku_sns/status/2128279699843682534",
+      "impressions": 2636,
+      "bookmarks": 11,
+      "follows": 1
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Google Flowたまらないっすよこれは...",
+      "url": "https://x.com/muku_sns/status/2127384769780699452",
+      "impressions": 1607,
+      "bookmarks": 9,
+      "follows": 0
+    },
+    {
+      "date": "2026-12-01",
+      "text": "話題のniji8G「マルチキャラクターリファレンス」を試してみました😳 顔・全身4方向・頭部6方向の3枚を作って「元絵1枚だけ」と同じお題で比較👇 お題：原宿で振り返る全身ショット 結果… 元絵1枚の方が服装キープできた🤣 ・3枚の方はスカートがパンツに変身 ・顔と髪型はどっちもほぼ一致",
+      "url": "https://x.com/muku_sns/status/2127720157334413504",
+      "impressions": 480,
+      "bookmarks": 6,
+      "follows": 0
+    }
+  ]
+}
