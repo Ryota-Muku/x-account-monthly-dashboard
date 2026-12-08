@@ -1,0 +1,539 @@
+{
+  "id": "mukuax-monthly-2026-11-01",
+  "kind": "monthly",
+  "account": "mukuax",
+  "start": "2026-11-01",
+  "end": "2026-11-30",
+  "measurementBasis": "post-cohort",
+  "contentOnly": true,
+  "postTotals": {
+    "impressions": 18100,
+    "engagements": 575,
+    "bookmarks": 16,
+    "follows": 2,
+    "unfollows": null,
+    "profile": 64,
+    "likes": 219,
+    "replies": 9,
+    "reposts": 78
+  },
+  "sourceLimitations": "Content CSVの取得範囲のみ。11月は11/20〜30の29投稿。日別指標は取得不可。投稿日はCSV記載日を保持。",
+  "calendarEnd": "2026-11-30",
+  "calendarExpectedDays": 30,
+  "acquiredAt": "2026-12-08T00:57:19.894314+00:00",
+  "days": 0,
+  "expectedDays": 30,
+  "provisional": true,
+  "totals": {
+    "impressions": null,
+    "engagements": null,
+    "bookmarks": null,
+    "follows": null,
+    "unfollows": null,
+    "profile": null,
+    "likes": null,
+    "replies": null,
+    "reposts": null
+  },
+  "previous": null,
+  "matchedComparison": null,
+  "dailySeries": [
+    {
+      "date": "2026-11-01",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-02",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-03",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-04",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-05",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-06",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-07",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-08",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-09",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-10",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-11",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-12",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-13",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-14",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-15",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-16",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-17",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-18",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-19",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-20",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-21",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-22",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-23",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-24",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-25",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-26",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-27",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-28",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-29",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-11-30",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    }
+  ],
+  "nextAction": "初稿→自己批評→修正版を並べ、実際の修正指示を1枚で添える。",
+  "notes": [
+    "本人プロフィール /mukuax とContent 3Mを確認しCSV再取得。11月の取得投稿は11/20〜30の29件。11/1〜19を0と扱わず月全体の網羅も主張しない。",
+    "取得29件の累積は18,100表示・16保存・投稿経由フォロー2。月内活動の合計・月間フォロー増ではない。日別指標は50フォロワー制限（確認時34人）で取得不可。"
+  ],
+  "insights": {
+    "observations": [
+      {
+        "title": "解説記事に3保存、修正工程に2保存",
+        "detail": "取得29件で累積16保存。Antigravity解説記事の案内は3,480表示・3保存、砕氷船の自己批評と修正工程は630表示・2保存。月全体の平均や成長率ではない。",
+        "sources": [
+          "https://x.com/mukuax/status/2125073979648123192",
+          "https://x.com/mukuax/status/2126850994759930301"
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "title": "完成品と一緒に直し方を渡す",
+        "detail": "完成映像だけでなく、どこを批評し何を直したかが実務読者の再利用の入口になる可能性。公開後時間が異なるため効果は未確定。",
+        "sources": [
+          "https://x.com/mukuax/status/2126850994759930301"
+        ]
+      }
+    ],
+    "experiments": [
+      {
+        "title": "初稿・指示・修正版を1画面で比較",
+        "detail": "同じ課題の初稿と修正版を並べ、実際に使った修正指示と実測時間を添える。同経過時間で保存とプロフィール遷移を記録する。",
+        "sources": [
+          "https://x.com/mukuax/status/2126850994759930301"
+        ],
+        "metric": "24/72時間後の保存率・プロフィール遷移率"
+      }
+    ]
+  },
+  "competitorResearch": {
+    "observedAt": "2026-12-01T00:35:56.218Z",
+    "summary": "Grokの公開調査から制作実務向けに3D工程の開示例を独立選定。画像衣装や物語アニメの例は本アカウントへ流用しない。",
+    "scope": "11月の3D制作1件と同作者の低反応販売告知1件。制作実務向けに独立選定。",
+    "findings": [
+      "子羊3D制作は11,492表示・124保存、本人講座告知は1,373表示・6保存。制作工程と告知を分けて読む。"
+    ],
+    "limitations": "投稿の本文・日時・公開指標は12/1の保存済み実画面照合。12/8にプロフィールの青バッジと約1.7万フォロワーを追加確認。投稿指標の再取得はしていない。取得時点や投稿年齢は異なり、売上・制作費は未検証。全投稿平均ではない。",
+    "examples": [
+      {
+        "author": "Stefan_3D_AI",
+        "title": "参照ボードから3Dレンダーまで3工程を開示",
+        "url": "https://x.com/Stefan_3D_AI/status/2126751377510826220",
+        "date": "2026-11-29",
+        "summary": "作者は参照案の比較、モデル化、毛とアニメーション・Blenderレンダーを説明。",
+        "takeaway": "納品に至る工程表として参照・修正・書き出しの成果物と自分の実測時間を分けて示す。",
+        "views": 11492,
+        "likes": 187,
+        "bookmarks": 124,
+        "observedAt": "2026-12-01T00:35:42.464Z",
+        "format": "3D制作実務",
+        "postType": "個人の制作投稿",
+        "eligibility": "青バッジ・現在フォロワー約1.7万を12/8に実画面確認。保存済み投稿指標は1万表示/100いいね以上。本人講座販売あり。",
+        "verification": "対象IDの作者・本文・時刻リンク・同一記事の公開指標を実画面照合。"
+      },
+      {
+        "author": "Stefan_3D_AI",
+        "title": "低反応参考例：本人講座の販売告知",
+        "url": "https://x.com/Stefan_3D_AI/status/2127205980333305999",
+        "date": "2026-11-30",
+        "summary": "割引条件・期限・リンク中心の販売告知。制作例とは別形式。",
+        "takeaway": "実務資料と告知は目的を分け、告知の成否を保存だけで判定しない。",
+        "views": 1373,
+        "likes": 14,
+        "bookmarks": 6,
+        "observedAt": "2026-12-01T00:35:56.218Z",
+        "format": "本人講座告知",
+        "postType": "同作者の販売投稿",
+        "eligibility": "同作者の低反応対照例。表示/いいね基準未達で成功事例には数えない。本人商品の販売告知。",
+        "verification": "対象IDの作者・本文・元投稿日時・公開指標を実画面照合。"
+      }
+    ]
+  },
+  "postCount": 29,
+  "topPosts": [
+    {
+      "date": "2026-11-24",
+      "text": "最近Gemini４の猛追がすごすぎるので、Geminiマスターには欠かせない 「Antigravity」を解説した記事を書きました👇 x.com/i/article/2125…",
+      "url": "https://x.com/mukuax/status/2125073979648123192",
+      "impressions": 3480,
+      "bookmarks": 3,
+      "follows": 0,
+      "likes": 12,
+      "replies": 0,
+      "reposts": 3
+    },
+    {
+      "date": "2026-11-23",
+      "text": "「もっとリアルにして」 AIにこの一言だけ返したら、こうなった😳 左が1回目、右が作り直し。 動画生成AIは使っていません。 全部Blenderのコードです👇 ━━━━━━━━━━ 使ったAI：Gemini 4 Neon ソフト：Blender 5.3（Mac1台） ━━━━━━━━━━ 🔸部品 854個 → 2,538個 🔸ポリゴン",
+      "url": "https://x.com/mukuax/status/2124849031889530958",
+      "impressions": 643,
+      "bookmarks": 2,
+      "follows": 1,
+      "likes": 12,
+      "replies": 3,
+      "reposts": 3
+    },
+    {
+      "date": "2026-11-26",
+      "text": "x.com/i/article/2125…",
+      "url": "https://x.com/mukuax/status/2125909028157153505",
+      "impressions": 1087,
+      "bookmarks": 2,
+      "follows": 0,
+      "likes": 7,
+      "replies": 0,
+      "reposts": 3
+    },
+    {
+      "date": "2026-11-29",
+      "text": "昨日の砕氷船、AIに自分で直させたらここまで変わりました😳これ画像も3Dモデルも動画生成も使っていません。 全部、AIが書いたコードだけです。 【どう工夫したか👇】 ①AIに「自分の作品を批評させる」 4コマ撮影 →「どこが嘘っぽいか」を自分で書く → 悪い所から直す これを11回繰り返させました",
+      "url": "https://x.com/mukuax/status/2126850994759930301",
+      "impressions": 630,
+      "bookmarks": 2,
+      "follows": 0,
+      "likes": 9,
+      "replies": 0,
+      "reposts": 3
+    },
+    {
+      "date": "2026-11-21",
+      "text": "「AIを使ってるのに、仕事がつながらない」それ、ツールより“役割分担”の問題かも。僕のMac miniでの仕事の流れを、Gemini 4 Neon × Three.jsで3D化してみました🤖✨ ・Grok／Geminiで調べる ・Claudeで企画を整理 ・Geminiで形にする ・最後は人が確かめる",
+      "url": "https://x.com/mukuax/status/2124091750688108893",
+      "impressions": 226,
+      "bookmarks": 1,
+      "follows": 0,
+      "likes": 8,
+      "replies": 0,
+      "reposts": 3
+    }
+  ]
+}

@@ -45,3 +45,6 @@ Keep the default view chart-first: daily line, top-post bars, reaction donut, pr
 - @mukuax はAI活用・制作実務（Web/ツール/3D/動画など）に合わせて独自の考察・公開競合調査を行う。muku_snsの競合例を自動コピーしない。Grokへ送るのは公開情報だけ。
 - 2026-11-25初回確認：managed openclawは@muku_snsのみログイン、account menuにmukuaxなし。managed mukuaxはXログイン画面、Analytics直行もログインへ遷移。user接続失敗。@mukuaxのAnalytics利用権・CSV互換・初回分析は未確認。mukuaxブラウザで本人のXログイン完了後、実際のプロフィール一致とAnalytics利用可否を確認して取得を再開する。
 - 投稿時刻分析 timing.html と旧 archive.html はmuku_sns専用。mukuax画面から隠す。別サイトmuku-ai-dailyと日次ネタ出しjobは変更しない。
+
+## Content-only fallback (2026-12-08)
+If identity and Content export are verified but Overview is blocked, do not discard post-level analysis. Run the same generator with DAILY.csv replaced by --content-only, explicit ACCOUNT, actual export acquisition time, and independent NOTES. This publishes a clearly labelled post-cohort partial report: postTotals are cumulative for acquired posts; daily totals/series remain null and previous-period comparisons remain unavailable. Preserve private exports and describe actual post-date coverage; never assert calendar activity or full cohort coverage. Keep existing complete daily reports rather than downgrading them. When daily access recovers, normal generation replaces the same period ID. Verify both account selectors, weekly/monthly history, chart metrics and mobile display.

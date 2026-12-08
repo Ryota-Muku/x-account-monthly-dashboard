@@ -1,0 +1,263 @@
+{
+  "id": "mukuax-weekly-2026-11-30",
+  "kind": "weekly",
+  "account": "mukuax",
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "measurementBasis": "post-cohort",
+  "contentOnly": true,
+  "postTotals": {
+    "impressions": 16244,
+    "engagements": 328,
+    "bookmarks": 30,
+    "follows": 4,
+    "unfollows": null,
+    "profile": 38,
+    "likes": 150,
+    "replies": 6,
+    "reposts": 50
+  },
+  "sourceLimitations": "Content CSVの取得範囲のみ。投稿日時ではなくCSV記載日で集計。日別指標はXの50フォロワー制限で取得不可。",
+  "calendarEnd": "2026-12-06",
+  "calendarExpectedDays": 7,
+  "acquiredAt": "2026-12-08T00:57:19.894314+00:00",
+  "days": 0,
+  "expectedDays": 7,
+  "provisional": true,
+  "totals": {
+    "impressions": null,
+    "engagements": null,
+    "bookmarks": null,
+    "follows": null,
+    "unfollows": null,
+    "profile": null,
+    "likes": null,
+    "replies": null,
+    "reposts": null
+  },
+  "previous": null,
+  "matchedComparison": null,
+  "dailySeries": [
+    {
+      "date": "2026-11-30",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-12-01",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-12-02",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-12-03",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-12-04",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-12-05",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    },
+    {
+      "date": "2026-12-06",
+      "impressions": null,
+      "engagements": null,
+      "bookmarks": null,
+      "follows": null,
+      "unfollows": null,
+      "profile": null,
+      "likes": null,
+      "replies": null,
+      "reposts": null
+    }
+  ],
+  "nextAction": "直せる研修資料をもう1本。変更前→文字修正→SVG保存と頼み方を見せ、24/72時間後の保存率を測る。",
+  "notes": [
+    "本人プロフィール /mukuax とContent 3Mを確認しCSV再取得。取得範囲は11/20〜12/7の49投稿。投稿日はCSV記載日で集計。日別指標は50フォロワー制限（確認時34人）で取得不能。",
+    "対象週の取得17件は返信等を含む。投稿別の全期間累積で、週内活動・同経過時間の成績比較ではない。未取得・削除投稿の存在は不明。日別の表示・保存・フォロー純増・前週比は不明のまま保持。"
+  ],
+  "insights": {
+    "observations": [
+      {
+        "title": "保存の57%が直せる研修資料に集中",
+        "detail": "取得17件は累積16,244表示・30保存。編集できる研修資料の投稿は3,582表示・17保存・投稿経由フォロー1。保存の56.7%を占める。期間内活動ではなく取得時点の累積。",
+        "sources": [
+          "https://x.com/mukuax/status/2129140355199303858"
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "title": "何を直せるかが保存理由になった可能性",
+        "detail": "モデルの新しさだけでなく、見出し・手順・配色を修正して持ち帰れる使い方が、実務読者の保存理由になった可能性。公開後時間や露出が異なるため因果は確定しない。",
+        "sources": [
+          "https://x.com/mukuax/status/2129140355199303858"
+        ]
+      }
+    ],
+    "experiments": [
+      {
+        "title": "研修図の修正を操作で見せる",
+        "detail": "Gemini＋SVGで架空の研修手順図を1つ作り、手順を並べ替える→一部だけ残す→元の文言へ戻る→SVG保存を見せる。実際の依頼文を添え、同じ公開後時間で保存とプロフィール遷移を比較する。",
+        "sources": [
+          "https://x.com/mukuax/status/2129140355199303858"
+        ],
+        "metric": "24/72時間後の保存率・プロフィール遷移率・修正の実測時間"
+      }
+    ]
+  },
+  "competitorResearch": {
+    "observedAt": "2026-12-08T00:59:56.532Z",
+    "summary": "制作工程を具体的な頼み方に落とす3D解説と、用途別の役割分担を見せる実務解説。",
+    "scope": "対象週11/30〜12/6、AI制作・業務活用の独立2例。個人・青バッジ・現在フォロワー約1.1万/2.6万を実画面確認。",
+    "findings": [
+      "完成品だけでなく依頼文と音声工程を見せる。",
+      "使える機能の羅列に留めず、どの仕事を渡すかを実演する。"
+    ],
+    "limitations": "Grok CLI検索と元投稿・プロフィールの実画面照合。抽出例で全投稿平均ではない。同作者の低反応対照例は未確保。機能・費用・制作成績は作者報告で、こちらで追試していない。添付動画の全編は未視聴。公開当時のフォロワー数は不明。",
+    "examples": [
+      {
+        "author": "kabumaru555",
+        "title": "3D解説動画をコードと別工程の音声で組む",
+        "url": "https://x.com/kabumaru555/status/2129578751503855740",
+        "date": "2026-12-06",
+        "summary": "作者はThree.jsで解説動画を作らせ、別途音声を付ける依頼手順を紹介。",
+        "takeaway": "研修説明図でも完成物→依頼文→音声を分け、読者が再利用できる工程を見せる。",
+        "views": 10631,
+        "likes": 140,
+        "bookmarks": 171,
+        "observedAt": "2026-12-08T00:59:56.532Z",
+        "format": "3D解説動画・工程紹介",
+        "postType": "個人のAI制作投稿",
+        "eligibility": "青バッジ色・フォロワー約1.1万・1万表示/100いいね以上を実画面確認。非アダルト投稿、公式金バッジではない。",
+        "verification": "対象IDの本文・日時12/6 23:08 JST・指標を同じ記事で照合。制作成果・費用は作者報告。"
+      },
+      {
+        "author": "studio_yebisu",
+        "title": "開発と調査・資料作成の役割を分ける",
+        "url": "https://x.com/studio_yebisu/status/2127885936180776963",
+        "date": "2026-12-02",
+        "summary": "作者は開発向け環境と調査・資料作成向けの使い分けを、本人アカウント調査の例とともに紹介。",
+        "takeaway": "機能名よりも任せる仕事と残す確認を、1つの実演で見せる。仕様・契約条件は断定せず自分の試行と区別する。",
+        "views": 102766,
+        "likes": 994,
+        "bookmarks": 1215,
+        "observedAt": "2026-12-08T00:59:56.211Z",
+        "format": "AI業務活用の実演解説",
+        "postType": "個人による解説投稿",
+        "eligibility": "青バッジ色・フォロワー約2.6万・1万表示/100いいね以上を実画面確認。対象は非アダルトの業務活用投稿。",
+        "verification": "対象IDの本文・日時12/2 07:01 JST・指標を同じ記事で照合。機能・利用条件は作者報告で公式検証していない。"
+      }
+    ]
+  },
+  "postCount": 17,
+  "topPosts": [
+    {
+      "date": "2026-12-05",
+      "text": "気づいてしまった。Geminiの資料は「直せる形」で頼む😳架空の新人研修で、文字と図形を編集できる小ツールを作ってみました🤖 見出しを直す → 手順を直す → 配色を変える → SVG保存。 実ブラウザをスクリプトで操作した画面録画です👇 コツは「スライド作って」だけでなく、",
+      "url": "https://x.com/mukuax/status/2129140355199303858",
+      "impressions": 3582,
+      "bookmarks": 17,
+      "follows": 1,
+      "likes": 26,
+      "replies": 0,
+      "reposts": 6
+    },
+    {
+      "date": "2026-12-01",
+      "text": "AIにアプリを作ってもらって、「画面の切り替えがなんか雑…」となる人へ🤖 Gemini（Antigravity）で、架空の出張申請アプリを同じ仕様から各1回作りました。 左：「自然に切り替えて」 右：動きの名前＋使う場所を指定 実際に操作して確認した結果👇 ・カードが詳細へ連続して動く → 右だけ",
+      "url": "https://x.com/mukuax/status/2127890701828677753",
+      "impressions": 1766,
+      "bookmarks": 4,
+      "follows": 0,
+      "likes": 11,
+      "replies": 1,
+      "reposts": 3
+    },
+    {
+      "date": "2026-12-05",
+      "text": "5秒の背景、時刻を変えるたびに作り直さなくていい👇背景の自作SVGはGemini制作。今回はそれを再利用し、GPTで待機画面を編集しました🤖✨ 【背景の光】と【案内文字】を別レイヤーに。「開始前→休憩中」「14:10→14:30」へ直しても、背景はそのままです。 比べたのは、この3つ。 ・静止画",
+      "url": "https://x.com/mukuax/status/2129200473815277657",
+      "impressions": 479,
+      "bookmarks": 2,
+      "follows": 0,
+      "likes": 9,
+      "replies": 0,
+      "reposts": 3
+    },
+    {
+      "date": "2026-11-30",
+      "text": "金閣。え、これ模型だったんですか？ 白い模型に突っ込んだら、その瞬間に夕日の金閣が現れる27秒✨ 撮影もドローンもゼロ。 ぜんぶGoogle Flowだけで作りました🤖 ① 白い模型の金閣を画像で作る ② 「突っ込んだ瞬間に実写に変わる」とカメラだけ指示 ③ 4秒ずつ動かして、AIエージェントがつなぐ",
+      "url": "https://x.com/mukuax/status/2127385320945819893",
+      "impressions": 364,
+      "bookmarks": 1,
+      "follows": 0,
+      "likes": 7,
+      "replies": 0,
+      "reposts": 3
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Geminiに動画編集の構成を任せたら？ 手持ちの3Dバイクの操作録画で試しました🤖✨左が元録画、右が20秒に編集した版です。 ① 完成品を先に見せる ② 色・照明・X-RAYの切り替えを見せる ③ 細部を見せ、完成形で締める カット表はGemini（Antigravity）が作成。",
+      "url": "https://x.com/mukuax/status/2127717233241767965",
+      "impressions": 435,
+      "bookmarks": 1,
+      "follows": 0,
+      "likes": 7,
+      "replies": 0,
+      "reposts": 3
+    }
+  ]
+}
