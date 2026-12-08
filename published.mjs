@@ -1,3 +1,4 @@
+import {renderPostReport} from './post-report.mjs';
 import {forAccount,reportAccount} from './accounts.mjs';
 import {esc,num,pct,er,change,lineChart,bars,donut,radar} from './charts.mjs';
 import {matchedPeriod,analysisContent,competitorContent} from './report-content.mjs';
@@ -8,9 +9,10 @@ function labels(){const account=$('accountSelect').value;document.querySelectorA
 labels();
 async function show(){
  const token=++generation,id=$('reportHistory').value;
- if(!id){$('publishedBody').textContent='@'+$('accountSelect').value+' の'+($('reportKind').value==='monthly'?'月次':'週次')+'レポートは未作成です。初回の本人Analytics CSVは未取得。Xで対象アカウントにログインし、Analytics利用可否とCSV取得を確認する必要があります。別アカウントのデータや0では代用しません。';$('reportMeta').textContent='未作成';return;}
+ if(!id){$('publishedBody').textContent='@'+$('accountSelect').value+' の'+($('reportKind').value==='monthly'?'月次':'週次')+'レポートは未作成です。この期間に公開できるデータはまだ登録されていません。別アカウントのデータや0では代用しません。';$('reportMeta').textContent='未作成';return;}
  try{
  const res=await fetch(`reports/${encodeURIComponent(id)}.json`,{cache:'no-store'});if(!res.ok)throw Error('fetch');const r=await res.json();if(token!==generation)return;if(reportAccount(r)!==$('accountSelect').value)throw Error('Account mismatch');
+ if(r.contentOnly){renderPostReport(r);return;}
  const t=r.totals,prior=!r.provisional?r.previous?.totals:null;
  $('reportMeta').textContent=`${r.start} 〜 ${r.end} · ${r.provisional?(r.kind==='monthly'?'暫定（月途中・取得範囲まで）':'暫定（期間途中／未完備）'):'期間終了'} · ${r.days}/${r.expectedDays}日取得${r.calendarExpectedDays&&r.calendarExpectedDays!==r.expectedDays?`（月全体 ${r.calendarExpectedDays}日）`:''} · 取得 ${new Date(r.acquiredAt).toLocaleString('ja-JP',{timeZone:'Asia/Tokyo'})} JST`;
  const delta=(a,b)=>{const v=change(a,b);return v==null?'比較なし':`${v>=0?'+':''}${v.toFixed(1)}%`};
