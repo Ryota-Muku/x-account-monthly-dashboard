@@ -1,0 +1,285 @@
+{
+  "id": "weekly-2026-12-07",
+  "kind": "weekly",
+  "account": "muku_sns",
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "measurementBasis": "daily-activity",
+  "contentOnly": false,
+  "postTotals": null,
+  "sourceLimitations": null,
+  "calendarEnd": "2026-12-13",
+  "calendarExpectedDays": 7,
+  "acquiredAt": "2026-12-14T00:03:25.689168+00:00",
+  "days": 7,
+  "expectedDays": 7,
+  "provisional": false,
+  "totals": {
+    "impressions": 35460,
+    "engagements": 636,
+    "bookmarks": 97,
+    "follows": 25,
+    "unfollows": 19,
+    "profile": 87,
+    "likes": 331,
+    "replies": 5,
+    "reposts": 85
+  },
+  "previous": {
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "days": 7,
+    "totals": {
+      "impressions": 51992,
+      "engagements": 729,
+      "bookmarks": 107,
+      "follows": 25,
+      "unfollows": 13,
+      "profile": 92,
+      "likes": 412,
+      "replies": 6,
+      "reposts": 108
+    }
+  },
+  "matchedComparison": null,
+  "dailySeries": [
+    {
+      "date": "2026-12-07",
+      "impressions": 6421,
+      "engagements": 114,
+      "bookmarks": 10,
+      "follows": 10,
+      "unfollows": 4,
+      "profile": 16,
+      "likes": 70,
+      "replies": 2,
+      "reposts": 15
+    },
+    {
+      "date": "2026-12-08",
+      "impressions": 7448,
+      "engagements": 117,
+      "bookmarks": 14,
+      "follows": 6,
+      "unfollows": 4,
+      "profile": 17,
+      "likes": 64,
+      "replies": 2,
+      "reposts": 17
+    },
+    {
+      "date": "2026-12-09",
+      "impressions": 5922,
+      "engagements": 140,
+      "bookmarks": 37,
+      "follows": 4,
+      "unfollows": 3,
+      "profile": 11,
+      "likes": 51,
+      "replies": 1,
+      "reposts": 14
+    },
+    {
+      "date": "2026-12-10",
+      "impressions": 2253,
+      "engagements": 33,
+      "bookmarks": 6,
+      "follows": 2,
+      "unfollows": 1,
+      "profile": 8,
+      "likes": 17,
+      "replies": 0,
+      "reposts": 2
+    },
+    {
+      "date": "2026-12-11",
+      "impressions": 2726,
+      "engagements": 37,
+      "bookmarks": 6,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 3,
+      "likes": 20,
+      "replies": 0,
+      "reposts": 8
+    },
+    {
+      "date": "2026-12-12",
+      "impressions": 5527,
+      "engagements": 111,
+      "bookmarks": 13,
+      "follows": 0,
+      "unfollows": 4,
+      "profile": 20,
+      "likes": 62,
+      "replies": 0,
+      "reposts": 16
+    },
+    {
+      "date": "2026-12-13",
+      "impressions": 5163,
+      "engagements": 84,
+      "bookmarks": 11,
+      "follows": 3,
+      "unfollows": 3,
+      "profile": 12,
+      "likes": 47,
+      "replies": 0,
+      "reposts": 13
+    }
+  ],
+  "nextAction": "日本旅14秒の作例を観光案内用途に絞り、完成形→作り方の順で1本検証する。",
+  "notes": [
+    "日別CSVは2026-11-17〜2026-12-14。対象週12/7〜12/13と比較週11/30〜12/6はいずれも7/7日。",
+    "CSVの日付表記をそのまま保持。時刻がない投稿行にJST変換は加えていません。",
+    "本人プロフィールリンクとCSV内の投稿URLを照合。投稿指標は取得時点累積であり、日別活動には合算しません。"
+  ],
+  "insights": {
+    "observations": [
+      {
+        "title": "日別活動は前週7日間と比較",
+        "detail": "12/7〜12/13は表示35,460（前週比-31.8%）、保存97（-9.3%）、新規フォロー25（+0.0%）。両週7日分のCSVを取得。",
+        "sources": []
+      },
+      {
+        "title": "保存上位の投稿と日別集計は別物",
+        "detail": "取得した対象週の投稿は26件。保存上位は取得時点で8件。投稿指標は公開後の累積で、週内活動量や同じ公開後時間の比較ではありません。",
+        "sources": [
+          "https://x.com/muku_sns/status/2130099769041424853"
+        ]
+      },
+      {
+        "title": "生成映像の紹介と企業用途の作例が保存上位",
+        "detail": "Happy wan紹介は保存8、Midjourney v9の実写作例は7、日本旅リールは5。用途を示す作例とツール紹介の両方が選定上位にあり、どちらが有効かはこの抜粋だけでは決まりません。",
+        "sources": [
+          "https://x.com/muku_sns/status/2130099769041424853",
+          "https://x.com/muku_sns/status/2131725882700271727",
+          "https://x.com/muku_sns/status/2132077542622605720"
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "title": "映像の驚きに使い道を添える余地",
+        "detail": "表示回数は減少した一方、新規フォロー数は前週と同じ25。映像の完成形と企業での具体用途を一緒に出すと、誰に役立つか伝えやすくなる可能性。アルゴリズム変更や作品品質低下が原因という証拠はありません。",
+        "sources": [
+          "https://x.com/muku_sns/status/2132077542622605720"
+        ]
+      }
+    ],
+    "experiments": [
+      {
+        "title": "日本旅14秒を「観光案内の導入」に絞って比較",
+        "detail": "人物と尺は固定し、完成映像→16シーンの設計→架空の観光案内への使い道の順で1本にまとめる。元作と比較し、冒頭の用途明示だけを変更点として記録。",
+        "sources": [
+          "https://x.com/muku_sns/status/2132077542622605720"
+        ],
+        "metric": "公開24時間後の保存/表示、フォロー、プロフィール遷移。公開年齢の違う現時点累積では判定しない。"
+      }
+    ]
+  },
+  "competitorResearch": {
+    "observedAt": "2026-12-14T00:06:47.865Z",
+    "summary": "完成MVと同日の予告を分けて観測。完成形と工程の役割分担を次の作例で試す。",
+    "scope": "2026-12-07〜2026-12-13 JST。公開X検索から各アカウント向けに同作者2投稿を選定。全件やランダム標本ではない。",
+    "findings": [
+      "完成MVと同日の予告を分けて観測。完成形と工程の役割分担を次の作例で試す。",
+      "対象IDごとに日時と公開指標を照合。投稿年齢・作者規模・形式差は揃っておらず、全投稿平均・成長率・因果の根拠にはしない。"
+    ],
+    "limitations": "フォロワー規模差は未補正。本人アカウントとの絶対数比較はしない。動画全編や制作手順の再現は行っていない。保存数が画面に現れない例は不明とし0で代用しない。過去週の事例は流用していない。",
+    "examples": [
+      {
+        "author": "mireco_log",
+        "title": "Blender空間とKlingを組み合わせた完成MV",
+        "url": "https://x.com/mireco_log/status/2132044203324776457",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-13T09:25:24.000Z",
+        "summary": "新曲MV OVERWRITE DAWNを公開。作者はClaude Codeを主に、Blenderで3D空間、ダンス部分にKlingを使用したと説明。",
+        "takeaway": "完成動画を先に見せ、空間とキャラ動作の担当ツールを分けて短く示す。",
+        "views": 658,
+        "likes": 30,
+        "bookmarks": null,
+        "observedAt": "2026-12-14T00:06:34.691Z",
+        "format": "MV・動画",
+        "postType": "オリジナル投稿",
+        "eligibility": "期間内の個人制作者による非アダルト制作例。公式・返信は除外。",
+        "verification": "対象IDの時刻リンク・本文・指標グループを実画面照合。手法は作者の説明。保存数は画面で未表示のため不明。"
+      },
+      {
+        "author": "mireco_log",
+        "title": "同作者のMV予告（反応が小さい例）",
+        "url": "https://x.com/mireco_log/status/2131959763030470934",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-13T03:49:52.000Z",
+        "summary": "同日夕方にMVを出す予告。Blenderの高速移動やキャラ動作の制作費について述べる。観測時点で表示168、いいね9。",
+        "takeaway": "予告と完成版は役割も形式も違う。完成形を直接見せる案を試すが、予告が劣るという因果は置かない。",
+        "views": 168,
+        "likes": 9,
+        "bookmarks": null,
+        "observedAt": "2026-12-14T00:06:47.865Z",
+        "format": "予告・静止画",
+        "postType": "オリジナル投稿",
+        "eligibility": "同作者の低反応観測例。期間内・非アダルト。",
+        "verification": "対象IDの時刻リンク・本文・指標グループを実画面照合。保存数は画面で未表示のため不明。"
+      }
+    ]
+  },
+  "postCount": 26,
+  "topPosts": [
+    {
+      "date": "2026-12-08",
+      "text": "ついにBlack FalconことHappy wanが本日リリース！！ どんな指示をしても、実写映画になってしまうこのクオリティ、、、。Seedanceを超える動画生成が爆弾されてしまったか！？",
+      "url": "https://x.com/muku_sns/status/2130099769041424853",
+      "impressions": 2172,
+      "bookmarks": 8,
+      "follows": 1,
+      "likes": 27,
+      "replies": 0,
+      "reposts": 3
+    },
+    {
+      "date": "2026-12-12",
+      "text": "マジでいい！midjourney v9の実写美女🥺🥺🥺",
+      "url": "https://x.com/muku_sns/status/2131725882700271727",
+      "impressions": 974,
+      "bookmarks": 7,
+      "follows": 0,
+      "likes": 24,
+      "replies": 0,
+      "reposts": 3
+    },
+    {
+      "date": "2026-12-08",
+      "text": "x.com/i/article/2130…",
+      "url": "https://x.com/muku_sns/status/2130213157910319359",
+      "impressions": 1424,
+      "bookmarks": 6,
+      "follows": 0,
+      "likes": 12,
+      "replies": 1,
+      "reposts": 5
+    },
+    {
+      "date": "2026-12-12",
+      "text": "x.com/i/article/2130…",
+      "url": "https://x.com/muku_sns/status/2131541376659816885",
+      "impressions": 3450,
+      "bookmarks": 6,
+      "follows": 0,
+      "likes": 15,
+      "replies": 0,
+      "reposts": 3
+    },
+    {
+      "date": "2026-12-09",
+      "text": "x.com/i/article/2130…",
+      "url": "https://x.com/muku_sns/status/2130503052075610530",
+      "impressions": 2185,
+      "bookmarks": 5,
+      "follows": 1,
+      "likes": 18,
+      "replies": 1,
+      "reposts": 3
+    }
+  ]
+}
