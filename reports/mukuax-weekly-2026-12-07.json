@@ -1,0 +1,287 @@
+{
+  "id": "mukuax-weekly-2026-12-07",
+  "kind": "weekly",
+  "account": "mukuax",
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "measurementBasis": "daily-activity",
+  "contentOnly": false,
+  "postTotals": null,
+  "sourceLimitations": null,
+  "calendarEnd": "2026-12-13",
+  "calendarExpectedDays": 7,
+  "acquiredAt": "2026-12-14T00:01:53.590731+00:00",
+  "days": 7,
+  "expectedDays": 7,
+  "provisional": false,
+  "totals": {
+    "impressions": 43810,
+    "engagements": 592,
+    "bookmarks": 131,
+    "follows": 44,
+    "unfollows": 5,
+    "profile": 92,
+    "likes": 269,
+    "replies": 1,
+    "reposts": 81
+  },
+  "previous": {
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "days": 7,
+    "totals": {
+      "impressions": 15104,
+      "engagements": 284,
+      "bookmarks": 30,
+      "follows": 8,
+      "unfollows": 1,
+      "profile": 31,
+      "likes": 154,
+      "replies": 6,
+      "reposts": 59
+    }
+  },
+  "matchedComparison": null,
+  "dailySeries": [
+    {
+      "date": "2026-12-07",
+      "impressions": 6389,
+      "engagements": 61,
+      "bookmarks": 4,
+      "follows": 1,
+      "unfollows": 0,
+      "profile": 9,
+      "likes": 34,
+      "replies": 0,
+      "reposts": 14
+    },
+    {
+      "date": "2026-12-08",
+      "impressions": 8662,
+      "engagements": 103,
+      "bookmarks": 24,
+      "follows": 6,
+      "unfollows": 0,
+      "profile": 10,
+      "likes": 49,
+      "replies": 0,
+      "reposts": 14
+    },
+    {
+      "date": "2026-12-09",
+      "impressions": 4315,
+      "engagements": 68,
+      "bookmarks": 17,
+      "follows": 4,
+      "unfollows": 1,
+      "profile": 10,
+      "likes": 29,
+      "replies": 0,
+      "reposts": 10
+    },
+    {
+      "date": "2026-12-10",
+      "impressions": 6551,
+      "engagements": 97,
+      "bookmarks": 29,
+      "follows": 14,
+      "unfollows": 2,
+      "profile": 16,
+      "likes": 40,
+      "replies": 1,
+      "reposts": 7
+    },
+    {
+      "date": "2026-12-11",
+      "impressions": 3409,
+      "engagements": 50,
+      "bookmarks": 9,
+      "follows": 2,
+      "unfollows": 0,
+      "profile": 10,
+      "likes": 21,
+      "replies": 0,
+      "reposts": 10
+    },
+    {
+      "date": "2026-12-12",
+      "impressions": 7911,
+      "engagements": 110,
+      "bookmarks": 21,
+      "follows": 8,
+      "unfollows": 2,
+      "profile": 17,
+      "likes": 51,
+      "replies": 0,
+      "reposts": 19
+    },
+    {
+      "date": "2026-12-13",
+      "impressions": 6573,
+      "engagements": 103,
+      "bookmarks": 27,
+      "follows": 9,
+      "unfollows": 0,
+      "profile": 20,
+      "likes": 45,
+      "replies": 0,
+      "reposts": 7
+    }
+  ],
+  "nextAction": "問い合わせ図の続編を1本作り、例外時の人の確認を操作で見せる。",
+  "notes": [
+    "日別CSVは2026-11-17〜2026-12-14。対象週12/7〜12/13と比較週11/30〜12/6はいずれも7/7日。",
+    "CSVの日付表記をそのまま保持。時刻がない投稿行にJST変換は加えていません。",
+    "本人プロフィールリンクとCSV内の投稿URLを照合。投稿指標は取得時点累積であり、日別活動には合算しません。"
+  ],
+  "insights": {
+    "observations": [
+      {
+        "title": "日別活動は前週7日間と比較",
+        "detail": "12/7〜12/13は表示43,810（前週比+190.1%）、保存131（+336.7%）、新規フォロー44（+450.0%）。両週7日分のCSVを取得。",
+        "sources": []
+      },
+      {
+        "title": "保存上位の投稿と日別集計は別物",
+        "detail": "取得した対象週の投稿は21件。保存上位は取得時点で32件。投稿指標は公開後の累積で、週内活動量や同じ公開後時間の比較ではありません。",
+        "sources": [
+          "https://x.com/mukuax/status/2130242176470893012"
+        ]
+      },
+      {
+        "title": "問い合わせ図・FAQ・根拠へ戻れる表が保存上位",
+        "detail": "保存上位3件は問い合わせの動く図32、FAQ取り込み前チェック30、セルへ戻れる週次表29。見栄えだけでなく、社内確認の場面を具体化した投稿が選定上位に入っています。全投稿の平均を示すものではありません。",
+        "sources": [
+          "https://x.com/mukuax/status/2130242176470893012",
+          "https://x.com/mukuax/status/2131763941940556140",
+          "https://x.com/mukuax/status/2130667350387261715"
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "title": "確認する人と操作が見える説明が保存に結び付く可能性",
+        "detail": "問い合わせ分類、固定ルール、元セルへの照合という用途が再利用を想像しやすい可能性。ただし配信先、公開後経過時間、題材差があり、伸長の原因とは断定しません。",
+        "sources": [
+          "https://x.com/mukuax/status/2130242176470893012",
+          "https://x.com/mukuax/status/2131763941940556140",
+          "https://x.com/mukuax/status/2130667350387261715"
+        ]
+      }
+    ],
+    "experiments": [
+      {
+        "title": "問い合わせ図に「例外→人が確認」を1分岐だけ加える",
+        "detail": "完成画面を先に見せ、架空3件のうち1件だけ例外判定へ。前作と同じ尺で、通常経路と確認待ちを並べて操作実演する。投稿本数を増やすのではなく1本で試す。",
+        "sources": [
+          "https://x.com/mukuax/status/2130242176470893012"
+        ],
+        "metric": "公開24時間後の保存/表示、新規フォロー、プロフィール遷移を記録。単発差は因果とみなさない。"
+      }
+    ]
+  },
+  "competitorResearch": {
+    "observedAt": "2026-12-14T00:07:19.355Z",
+    "summary": "動く完成画面とツールの制約を一言で示す投稿を採用。同作者の自己引用続編も別の観測例として確認。",
+    "scope": "2026-12-07〜2026-12-13 JST。公開X検索から各アカウント向けに同作者2投稿を選定。全件やランダム標本ではない。",
+    "findings": [
+      "動く完成画面とツールの制約を一言で示す投稿を採用。同作者の自己引用続編も別の観測例として確認。",
+      "対象IDごとに日時と公開指標を照合。投稿年齢・作者規模・形式差は揃っておらず、全投稿平均・成長率・因果の根拠にはしない。"
+    ],
+    "limitations": "フォロワー規模差は未補正。本人アカウントとの絶対数比較はしない。動画全編や制作手順の再現は行っていない。保存数が画面に現れない例は不明とし0で代用しない。過去週の事例は流用していない。",
+    "examples": [
+      {
+        "author": "Majin_AppSheet",
+        "title": "Geminiだけで動くGoogleスライドを実演",
+        "url": "https://x.com/Majin_AppSheet/status/2132024651073372430",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-13T08:07:42.000Z",
+        "summary": "普通のGoogleスライドが動く画面録画を提示。動画ファイルやHTMLは使わずGeminiアプリだけと作者が説明。",
+        "takeaway": "何が動くかと使っていないものを先に示す。架空の新人研修1枚で、完成画面と編集操作を短く実演する案。",
+        "views": 45519,
+        "likes": 352,
+        "bookmarks": 239,
+        "observedAt": "2026-12-14T00:07:00.381Z",
+        "format": "スライド・画面録画",
+        "postType": "オリジナル投稿",
+        "eligibility": "期間内の個人実践者のデモ。公式・返信ではない。",
+        "verification": "対象IDの日時・本文・公開指標を実画面照合。制作手法は作者報告で再現結果ではない。"
+      },
+      {
+        "author": "Majin_AppSheet",
+        "title": "同作者のヒーロースライド続編",
+        "url": "https://x.com/Majin_AppSheet/status/2132101188057518354",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-13T13:11:50.000Z",
+        "summary": "経営戦略資料の途中にヒーロースライドを挟む例。イベント特典候補にも言及する自己引用。観測時点で表示4190、いいね28、保存17。",
+        "takeaway": "単独デモと自己引用続編は露出条件が違う。特典案内と実演を分け、同じ公開後時間の保存を測る。",
+        "views": 4190,
+        "likes": 28,
+        "bookmarks": 17,
+        "observedAt": "2026-12-14T00:07:19.355Z",
+        "format": "スライド・画面録画",
+        "postType": "自己引用投稿",
+        "eligibility": "同作者の低反応観測例。期間内。イベント特典への言及あり。",
+        "verification": "対象IDに一致する外側の時刻リンクと指標を照合。引用元や返信の数字は除外。"
+      }
+    ]
+  },
+  "postCount": 21,
+  "topPosts": [
+    {
+      "date": "2026-12-08",
+      "text": "手が止まった。Geminiで問い合わせの流れを動く図に🤖架空の3種類の問い合わせで、社内の引き継ぎを説明する画面を作りました。 種類を選ぶ → 人が内容を確認 → 担当へ表示。 「次へ」で1段階ずつ、経路と説明が変わります。 頼むときは【問い合わせの種類・担当・動かし方・作らない機能】まで。",
+      "url": "https://x.com/mukuax/status/2130242176470893012",
+      "impressions": 14854,
+      "bookmarks": 32,
+      "follows": 5,
+      "likes": 35,
+      "replies": 0,
+      "reposts": 6
+    },
+    {
+      "date": "2026-12-12",
+      "text": "気づいてしまった。Geminiで「FAQ 取り込み前チェック」の単一HTMLを作ってみたら、教育・総務の相談ツールほど、AIに任せない固定ルールがしっくりきます。",
+      "url": "https://x.com/mukuax/status/2131763941940556140",
+      "impressions": 3483,
+      "bookmarks": 30,
+      "follows": 2,
+      "likes": 37,
+      "replies": 0,
+      "reposts": 3
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Geminiで、数字から根拠へ戻れる週次表。メモ推奨です📝 架空6行のデータだけを使い、部署別の金額や棒グラフを押すと該当行とセル番地（C2等）を強調表示。空欄C5は0や推測値にせず「未入力1件」、B営業は「入力済分」と明示し、社内週次報告の確認用叩き台として組んでいます。",
+      "url": "https://x.com/mukuax/status/2130667350387261715",
+      "impressions": 3398,
+      "bookmarks": 29,
+      "follows": 3,
+      "likes": 34,
+      "replies": 0,
+      "reposts": 3
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Geminiで「3ステップの接続ガイド」を作ってみました😳会議室で『ケーブルをつないだのに映らない…』 新人研修でも、よくある場面ですよね。 そこで今回は、 ① ケーブルをつなぐ ② 入力を切り替える ③ テスト画面を表示する この流れを、操作しながら確認できるHTMLにしてみました👇",
+      "url": "https://x.com/mukuax/status/2131022508052852887",
+      "impressions": 1018,
+      "bookmarks": 6,
+      "follows": 2,
+      "likes": 14,
+      "replies": 1,
+      "reposts": 2
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Geminiに頼むなら、文章だけじゃもったいない😳4つの契約を見直す「動く棚卸しレシート」を作ってみました。 「このツール、何人分の契約が必要？」 「席数を減らしたら、年間でどれくらい変わる？」 契約更新前に相談したいのは、こういう具体的な話ですよね。",
+      "url": "https://x.com/mukuax/status/2131380652948029852",
+      "impressions": 1492,
+      "bookmarks": 6,
+      "follows": 0,
+      "likes": 16,
+      "replies": 0,
+      "reposts": 5
+    }
+  ]
+}
