@@ -1,5 +1,13 @@
 [
   {
+    "id": "weekly-2026-12-21",
+    "account": "muku_sns",
+    "kind": "weekly",
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "provisional": false
+  },
+  {
     "id": "weekly-2026-12-07",
     "account": "muku_sns",
     "kind": "weekly",

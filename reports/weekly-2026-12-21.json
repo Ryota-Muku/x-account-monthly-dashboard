@@ -1,0 +1,342 @@
+{
+  "id": "weekly-2026-12-21",
+  "kind": "weekly",
+  "account": "muku_sns",
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "measurementBasis": "daily-activity",
+  "contentOnly": false,
+  "postTotals": null,
+  "sourceLimitations": null,
+  "calendarEnd": "2026-12-27",
+  "calendarExpectedDays": 7,
+  "acquiredAt": "2026-12-28T00:03:21.134Z",
+  "days": 7,
+  "expectedDays": 7,
+  "provisional": false,
+  "totals": {
+    "impressions": 89856,
+    "engagements": 1068,
+    "bookmarks": 238,
+    "follows": 62,
+    "unfollows": 11,
+    "profile": 139,
+    "likes": 526,
+    "replies": 19,
+    "reposts": 114
+  },
+  "previous": {
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "days": 7,
+    "totals": {
+      "impressions": 217967,
+      "engagements": 1869,
+      "bookmarks": 489,
+      "follows": 96,
+      "unfollows": 19,
+      "profile": 316,
+      "likes": 823,
+      "replies": 37,
+      "reposts": 174
+    }
+  },
+  "matchedComparison": null,
+  "dailySeries": [
+    {
+      "date": "2026-12-21",
+      "impressions": 28068,
+      "engagements": 285,
+      "bookmarks": 73,
+      "follows": 18,
+      "unfollows": 0,
+      "profile": 43,
+      "likes": 129,
+      "replies": 7,
+      "reposts": 23
+    },
+    {
+      "date": "2026-12-22",
+      "impressions": 11619,
+      "engagements": 114,
+      "bookmarks": 20,
+      "follows": 7,
+      "unfollows": 0,
+      "profile": 14,
+      "likes": 64,
+      "replies": 4,
+      "reposts": 12
+    },
+    {
+      "date": "2026-12-23",
+      "impressions": 7777,
+      "engagements": 101,
+      "bookmarks": 26,
+      "follows": 5,
+      "unfollows": 2,
+      "profile": 15,
+      "likes": 42,
+      "replies": 2,
+      "reposts": 14
+    },
+    {
+      "date": "2026-12-24",
+      "impressions": 7035,
+      "engagements": 88,
+      "bookmarks": 8,
+      "follows": 4,
+      "unfollows": 3,
+      "profile": 11,
+      "likes": 51,
+      "replies": 2,
+      "reposts": 13
+    },
+    {
+      "date": "2026-12-25",
+      "impressions": 8205,
+      "engagements": 109,
+      "bookmarks": 26,
+      "follows": 5,
+      "unfollows": 2,
+      "profile": 13,
+      "likes": 55,
+      "replies": 1,
+      "reposts": 13
+    },
+    {
+      "date": "2026-12-26",
+      "impressions": 17308,
+      "engagements": 248,
+      "bookmarks": 69,
+      "follows": 13,
+      "unfollows": 0,
+      "profile": 23,
+      "likes": 118,
+      "replies": 2,
+      "reposts": 21
+    },
+    {
+      "date": "2026-12-27",
+      "impressions": 9844,
+      "engagements": 123,
+      "bookmarks": 16,
+      "follows": 10,
+      "unfollows": 4,
+      "profile": 20,
+      "likes": 67,
+      "replies": 1,
+      "reposts": 18
+    }
+  ],
+  "nextAction": "キャラ絵4枚→3Dの完成品と入力絵を並べ、再現手順を1本投稿。24時間後の表示・保存・プロフィールアクセスを記録する。",
+  "notes": [
+    "日別活動：12/21〜12/27は7/7日、比較12/14〜12/20も7/7日。表示89,856（前週217,967、58.8%減）、保存238（前週489、51.3%減）、新規フォロー62・解除11（純増51）。",
+    "反応数÷表示数は1.19%（前週0.86%）。同じ人の行動を追った転換率ではない。",
+    "投稿別CSVは対象日付38行。返信等を含み得る取得行数で、オリジナル投稿本数ではない。指標は取得時点の累積値で日別活動と合算しない。",
+    "保存上位はキャラ絵4枚から3Dを作る実例70件、蚊とのバトル動画29件。経過日数が異なり同条件の優劣ではない。",
+    "日付のみのCSVは元の暦日を維持。投稿時刻やJST投稿日へ換算していない。"
+  ],
+  "insights": {
+    "observations": [
+      {
+        "title": "表示58.8%減、保存51.3%減",
+        "detail": "日別活動は表示89,856・保存238。比較週は表示217,967・保存489。両週7日分を取得。純増フォロー51（前週77）。原因はこの集計では特定できない。",
+        "sources": []
+      },
+      {
+        "title": "3D実例が投稿別保存上位",
+        "detail": "キャラ絵4枚から3Dを作る投稿は保存70・表示7,059、蚊とのバトル動画は保存29・表示8,693。取得時点の累積値で投稿年齢は統一されていない。",
+        "sources": [
+          "https://x.com/muku_sns/status/2136447353607626998",
+          "https://x.com/muku_sns/status/2134851828475150350"
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "title": "入力と完成物を見せる実例は保存用途を作れる可能性",
+        "detail": "上位3D例は入力枚数・コード・完成物が具体的。ただし投稿形式や露出量の差もあり、保存増の原因とは断定できない。",
+        "sources": [
+          "https://x.com/muku_sns/status/2136447353607626998"
+        ]
+      },
+      {
+        "title": "修正前後の対比は制作の悩みに接続できる可能性",
+        "detail": "Anime Studio例は線・色・動きの失敗を3項目で説明。累積保存7と小さく効果の証明ではない。完成動画だけとの比較実験候補。",
+        "sources": [
+          "https://x.com/muku_sns/status/2136823779674452177"
+        ]
+      },
+      {
+        "title": "完成品と再現入口を分けると保存用途を作れる可能性",
+        "detail": "競合のMV例は保存227、短い戦闘例は保存2。作者・規模・公開時刻が異なり効果比較ではないが、制作手順へ戻る導線を次の自作デモで検証する候補になる。",
+        "sources": [
+          "https://x.com/yukijiokuribito/status/2136719945321046435",
+          "https://x.com/koharu1207k1/status/2136552567660568981"
+        ]
+      }
+    ],
+    "experiments": [
+      {
+        "title": "入力絵4枚→3Dの再現手順",
+        "detail": "冒頭に入力4枚と完成品を並べ、実際に使った指示・修正点を3項目で提示。公開済みの制作実例を使い、未実証の性能保証はしない。",
+        "sources": [
+          "https://x.com/muku_sns/status/2136447353607626998"
+        ],
+        "metric": "投稿24時間後の表示・保存・プロフィールアクセスを同経過時間で記録"
+      },
+      {
+        "title": "同じアニメの修正前後を左右比較",
+        "detail": "線の安定・色の分離・動作密度の1条件だけ変更し、見やすさを聞く。変更条件と完成物を明示する。",
+        "sources": [
+          "https://x.com/muku_sns/status/2136823779674452177"
+        ],
+        "metric": "24時間後の保存数と具体的な比較コメント。単純差を因果効果としない。"
+      },
+      {
+        "title": "10秒の自作キャラ演出＋3項目の制作メモ",
+        "detail": "競合から借りるのは完成物を先に見せる考え方だけ。自作キャラ・別の場面・別レイアウトで、入力素材と修正1点を提示。既存プロンプトや音楽は転用しない。",
+        "sources": [
+          "https://x.com/yukijiokuribito/status/2136719945321046435",
+          "https://x.com/lucky_note_lab/status/2136971571046879321"
+        ],
+        "metric": "24時間後の表示・保存・プロフィールアクセス。作者間の成長因果とはしない。"
+      }
+    ]
+  },
+  "competitorResearch": {
+    "observedAt": "2026-12-28T00:10:09.466Z",
+    "summary": "同期間の個人制作3例と同作者の低反応1例を公開画面で照合。完成品と再現入口を分ける型、短尺化、自然な終端設計を次の制作実験にする。",
+    "scope": "2026/12/21〜12/27 JST。非アダルトのAI画像・動画制作。Grok CLIの公開検索候補をX実画面照合。実際に得られた例は12/26〜27に偏る。",
+    "findings": [
+      "アニメMVの具体的な作り方へつなぐ例は保存227。短い戦闘動画はいいね124に対して保存2で、反応の種類が違う。",
+      "同作者の別動画は表示555・いいね44。高反応例だけを並べず、小さい反応も対照として残した。",
+      "撮影を止める理由を説明した例は保存24。完成物のどの工夫を解説するかを投稿案の変数にする。"
+    ],
+    "limitations": "抽出4件のみで全投稿平均ではない。アカウント規模・公開後の日数が揃わず成長率や因果を推定できない。初回Grokは中断・証拠不足、回復回答で不足を確認後、対象を絞って再検索し完了した。検索は期間後半に偏り、3D・週前半の十分な候補は得られていない。動画全編や作者の制作手順は未再現。低反応例の保存はUI未表示のためnull。",
+    "examples": [
+      {
+        "author": "yukijiokuribito",
+        "title": "イラスト1枚から10秒のアニメMV",
+        "url": "https://x.com/yukijiokuribito/status/2136719945321046435",
+        "date": "2026-12-26",
+        "summary": "MUSE向けに短いMVの演出要素を列挙し、元投稿に実例、返信にプロンプトを配置した例。表示26,504・保存227。",
+        "takeaway": "完成品を先に見せ、再現の入口を分ける。ただし既存の台本や構成を写さず、自作キャラの別場面で説明する。",
+        "views": 26504,
+        "likes": 322,
+        "bookmarks": 227,
+        "observedAt": "2026-12-28T00:09:18.940Z",
+        "format": "アニメ動画＋手順返信",
+        "postType": "個人の制作例",
+        "eligibility": "期間内JST・個人投稿・非アダルトの制作例。広告関係は未確認。",
+        "verification": "X実画面で対象IDに一致する本文・元日時・公開指標を照合。引用・返信の指標を除外。制作方法は作者の説明で、再現・動画全編の検証はしていない。"
+      },
+      {
+        "author": "koharu1207k1",
+        "title": "時間枠の制約で短く作った戦闘動画",
+        "url": "https://x.com/koharu1207k1/status/2136552567660568981",
+        "date": "2026-12-26",
+        "summary": "作者はMuseの生成枠の都合で15秒案を短縮したと説明。表示1,732・いいね124・保存2。",
+        "takeaway": "短い完成品を出す型。ただし会話反応の多さと手順保存は別の目的として測る。",
+        "views": 1732,
+        "likes": 124,
+        "bookmarks": 2,
+        "observedAt": "2026-12-28T00:09:40.868Z",
+        "format": "短尺動画＋制作制約の説明",
+        "postType": "個人の制作例",
+        "eligibility": "期間内JST・個人投稿・非アダルトの制作例。広告関係は未確認。",
+        "verification": "X実画面で対象IDに一致する本文・元日時・公開指標を照合。引用・返信の指標を除外。制作方法は作者の説明で、再現・動画全編の検証はしていない。"
+      },
+      {
+        "author": "lucky_note_lab",
+        "title": "撮影を止める理由まで設計する",
+        "url": "https://x.com/lucky_note_lab/status/2136971571046879321",
+        "date": "2026-12-27",
+        "summary": "15秒AI動画の終端にカメラが下を向く理由を置く、と作者が説明。元投稿は説明画像と記事導線。実画面は表示3,490・いいね30・保存24。",
+        "takeaway": "物理的に自然な終わり方を、修正前後の自作デモで示す。モデル名の紹介だけにしない。",
+        "views": 3490,
+        "likes": 30,
+        "bookmarks": 24,
+        "observedAt": "2026-12-28T00:10:09.466Z",
+        "format": "説明画像＋記事導線",
+        "postType": "個人の制作例",
+        "eligibility": "期間内JST・個人投稿・非アダルトの制作例。広告関係は未確認。",
+        "verification": "X実画面で対象IDに一致する本文・元日時・公開指標を照合。引用・返信の指標を除外。制作方法は作者の説明で、再現・動画全編の検証はしていない。"
+      },
+      {
+        "author": "koharu1207k1",
+        "title": "同作者の低反応例：着物と雪の10秒動画",
+        "url": "https://x.com/koharu1207k1/status/2136869650147545232",
+        "date": "2026-12-27",
+        "summary": "表示555・いいね44。本文は着物・雪・微笑を紹介し、ツール名や工程は示さない。保存は実画面の指標欄に出ず不明。引用元の日時や数字は除外。",
+        "takeaway": "同作者でも反応は異なる。投稿時刻・公開後の経過時間・題材・フォロワーとの会話が違い、手法の因果比較には使えない。",
+        "views": 555,
+        "likes": 44,
+        "bookmarks": null,
+        "observedAt": "2026-12-28T00:09:53.354Z",
+        "format": "短尺動画＋引用",
+        "postType": "同作者の低反応対照例",
+        "eligibility": "期間内JST・個人投稿・非アダルトの制作例。広告関係は未確認。",
+        "verification": "X実画面で対象IDに一致する本文・元日時・公開指標を照合。引用・返信の指標を除外。制作方法は作者の説明で、再現・動画全編の検証はしていない。"
+      }
+    ]
+  },
+  "postCount": 38,
+  "topPosts": [
+    {
+      "date": "2026-12-25",
+      "text": "え、待って。この子、絵じゃなくて3Dです😳 作ったのはOpus 5.6。 渡したのは、キャラの絵4枚だけ。 3D素材なし。3D生成AIもなし。 中身はぜんぶPythonのコード（1,458行）🤖 しかも、横と後ろの絵まで渡すと フードの形や袖の線まで、元の絵に近づきます✨ 自作キャラがいる人、",
+      "url": "https://x.com/muku_sns/status/2136447353607626998",
+      "impressions": 7059,
+      "bookmarks": 70,
+      "follows": 0,
+      "likes": 77,
+      "replies": 0,
+      "reposts": 7
+    },
+    {
+      "date": "2026-12-21",
+      "text": "海外で流行ってる蚊とのバトルが面白すぎたので、KLING4.5で作ってみた。 本当にあらゆる動きがヌルヌルでマジで最高なクオリティだわ...",
+      "url": "https://x.com/muku_sns/status/2134851828475150350",
+      "impressions": 8693,
+      "bookmarks": 29,
+      "follows": 5,
+      "likes": 63,
+      "replies": 3,
+      "reposts": 9
+    },
+    {
+      "date": "2026-12-22",
+      "text": "x.com/i/article/2135…",
+      "url": "https://x.com/muku_sns/status/2135225229081522195",
+      "impressions": 13777,
+      "bookmarks": 18,
+      "follows": 1,
+      "likes": 28,
+      "replies": 0,
+      "reposts": 3
+    },
+    {
+      "date": "2026-12-22",
+      "text": "動画編集、18分→14分。 Claude Opus 5.6に同じ素材・同じ指示書で編集させたら、5.5より速くて安かった😳 でも本題はここから。 完成した動画をSonnet 5.6に見せたら、 作ったOpusが見落としたミスを**85秒で7件見つけて、直しまで終わらせてきました。 ・Opus 5.6で編集：13分50秒 ・Sonnet",
+      "url": "https://x.com/muku_sns/status/2135329748972896739",
+      "impressions": 1686,
+      "bookmarks": 11,
+      "follows": 0,
+      "likes": 21,
+      "replies": 1,
+      "reposts": 4
+    },
+    {
+      "date": "2026-12-26",
+      "text": "Higgsfieldの【Anime Studio】で アニメを動かした2本です。 左が1本目、右が作り直し。 コマ送りで見比べたら、 怪しいのは3つでした👇 ① 線：手描き風のラフな線 → 動くたびに形が変わって崩れる ② 色：傘と服がほぼ同じ色 → 境目が消えて、溶ける ③ 動き：約1秒で3回も攻撃 →",
+      "url": "https://x.com/muku_sns/status/2136823779674452177",
+      "impressions": 3055,
+      "bookmarks": 7,
+      "follows": 1,
+      "likes": 22,
+      "replies": 1,
+      "reposts": 4
+    }
+  ]
+}
