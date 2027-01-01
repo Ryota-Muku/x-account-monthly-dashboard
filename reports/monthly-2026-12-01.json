@@ -1,0 +1,575 @@
+{
+  "id": "monthly-2026-12-01",
+  "kind": "monthly",
+  "account": "muku_sns",
+  "start": "2026-12-01",
+  "end": "2026-12-31",
+  "measurementBasis": "daily-activity",
+  "contentOnly": false,
+  "postTotals": null,
+  "sourceLimitations": null,
+  "calendarEnd": "2026-12-31",
+  "calendarExpectedDays": 31,
+  "acquiredAt": "2027-01-01T00:31:17.036Z",
+  "days": 31,
+  "expectedDays": 31,
+  "provisional": false,
+  "totals": {
+    "impressions": 471124,
+    "engagements": 5101,
+    "bookmarks": 1204,
+    "follows": 240,
+    "unfollows": 66,
+    "profile": 722,
+    "likes": 2446,
+    "replies": 75,
+    "reposts": 527
+  },
+  "previous": {
+    "start": "2026-11-01",
+    "end": "2026-11-30",
+    "days": 30,
+    "totals": {
+      "impressions": 542011,
+      "engagements": 7349,
+      "bookmarks": 1811,
+      "follows": 335,
+      "unfollows": 71,
+      "profile": 1003,
+      "likes": 3591,
+      "replies": 154,
+      "reposts": 617
+    }
+  },
+  "matchedComparison": null,
+  "dailySeries": [
+    {
+      "date": "2026-12-01",
+      "impressions": 7677,
+      "engagements": 96,
+      "bookmarks": 18,
+      "follows": 5,
+      "unfollows": 4,
+      "profile": 12,
+      "likes": 55,
+      "replies": 0,
+      "reposts": 11
+    },
+    {
+      "date": "2026-12-02",
+      "impressions": 6348,
+      "engagements": 82,
+      "bookmarks": 13,
+      "follows": 4,
+      "unfollows": 2,
+      "profile": 13,
+      "likes": 40,
+      "replies": 2,
+      "reposts": 13
+    },
+    {
+      "date": "2026-12-03",
+      "impressions": 5407,
+      "engagements": 110,
+      "bookmarks": 14,
+      "follows": 3,
+      "unfollows": 2,
+      "profile": 14,
+      "likes": 62,
+      "replies": 0,
+      "reposts": 18
+    },
+    {
+      "date": "2026-12-04",
+      "impressions": 5179,
+      "engagements": 85,
+      "bookmarks": 11,
+      "follows": 1,
+      "unfollows": 0,
+      "profile": 12,
+      "likes": 52,
+      "replies": 0,
+      "reposts": 10
+    },
+    {
+      "date": "2026-12-05",
+      "impressions": 4346,
+      "engagements": 76,
+      "bookmarks": 6,
+      "follows": 1,
+      "unfollows": 2,
+      "profile": 12,
+      "likes": 45,
+      "replies": 0,
+      "reposts": 13
+    },
+    {
+      "date": "2026-12-06",
+      "impressions": 6057,
+      "engagements": 89,
+      "bookmarks": 4,
+      "follows": 2,
+      "unfollows": 1,
+      "profile": 10,
+      "likes": 58,
+      "replies": 2,
+      "reposts": 15
+    },
+    {
+      "date": "2026-12-07",
+      "impressions": 6421,
+      "engagements": 114,
+      "bookmarks": 10,
+      "follows": 10,
+      "unfollows": 4,
+      "profile": 16,
+      "likes": 70,
+      "replies": 2,
+      "reposts": 15
+    },
+    {
+      "date": "2026-12-08",
+      "impressions": 7448,
+      "engagements": 117,
+      "bookmarks": 14,
+      "follows": 6,
+      "unfollows": 4,
+      "profile": 17,
+      "likes": 64,
+      "replies": 2,
+      "reposts": 17
+    },
+    {
+      "date": "2026-12-09",
+      "impressions": 5922,
+      "engagements": 140,
+      "bookmarks": 37,
+      "follows": 4,
+      "unfollows": 3,
+      "profile": 11,
+      "likes": 51,
+      "replies": 1,
+      "reposts": 14
+    },
+    {
+      "date": "2026-12-10",
+      "impressions": 2253,
+      "engagements": 33,
+      "bookmarks": 6,
+      "follows": 2,
+      "unfollows": 1,
+      "profile": 8,
+      "likes": 17,
+      "replies": 0,
+      "reposts": 2
+    },
+    {
+      "date": "2026-12-11",
+      "impressions": 2726,
+      "engagements": 37,
+      "bookmarks": 6,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 3,
+      "likes": 20,
+      "replies": 0,
+      "reposts": 8
+    },
+    {
+      "date": "2026-12-12",
+      "impressions": 5527,
+      "engagements": 111,
+      "bookmarks": 13,
+      "follows": 0,
+      "unfollows": 4,
+      "profile": 20,
+      "likes": 62,
+      "replies": 0,
+      "reposts": 16
+    },
+    {
+      "date": "2026-12-13",
+      "impressions": 5163,
+      "engagements": 84,
+      "bookmarks": 11,
+      "follows": 3,
+      "unfollows": 3,
+      "profile": 12,
+      "likes": 47,
+      "replies": 0,
+      "reposts": 13
+    },
+    {
+      "date": "2026-12-14",
+      "impressions": 15434,
+      "engagements": 166,
+      "bookmarks": 25,
+      "follows": 5,
+      "unfollows": 1,
+      "profile": 25,
+      "likes": 92,
+      "replies": 3,
+      "reposts": 20
+    },
+    {
+      "date": "2026-12-15",
+      "impressions": 23408,
+      "engagements": 133,
+      "bookmarks": 19,
+      "follows": 2,
+      "unfollows": 2,
+      "profile": 21,
+      "likes": 72,
+      "replies": 6,
+      "reposts": 14
+    },
+    {
+      "date": "2026-12-16",
+      "impressions": 95033,
+      "engagements": 721,
+      "bookmarks": 240,
+      "follows": 48,
+      "unfollows": 4,
+      "profile": 121,
+      "likes": 282,
+      "replies": 12,
+      "reposts": 50
+    },
+    {
+      "date": "2026-12-17",
+      "impressions": 23657,
+      "engagements": 247,
+      "bookmarks": 55,
+      "follows": 13,
+      "unfollows": 2,
+      "profile": 36,
+      "likes": 118,
+      "replies": 4,
+      "reposts": 30
+    },
+    {
+      "date": "2026-12-18",
+      "impressions": 6549,
+      "engagements": 83,
+      "bookmarks": 14,
+      "follows": 0,
+      "unfollows": 5,
+      "profile": 14,
+      "likes": 40,
+      "replies": 3,
+      "reposts": 11
+    },
+    {
+      "date": "2026-12-19",
+      "impressions": 6375,
+      "engagements": 81,
+      "bookmarks": 12,
+      "follows": 3,
+      "unfollows": 2,
+      "profile": 10,
+      "likes": 48,
+      "replies": 0,
+      "reposts": 10
+    },
+    {
+      "date": "2026-12-20",
+      "impressions": 47511,
+      "engagements": 438,
+      "bookmarks": 124,
+      "follows": 25,
+      "unfollows": 3,
+      "profile": 89,
+      "likes": 171,
+      "replies": 9,
+      "reposts": 39
+    },
+    {
+      "date": "2026-12-21",
+      "impressions": 28068,
+      "engagements": 285,
+      "bookmarks": 73,
+      "follows": 18,
+      "unfollows": 0,
+      "profile": 43,
+      "likes": 129,
+      "replies": 7,
+      "reposts": 23
+    },
+    {
+      "date": "2026-12-22",
+      "impressions": 11619,
+      "engagements": 114,
+      "bookmarks": 20,
+      "follows": 7,
+      "unfollows": 0,
+      "profile": 14,
+      "likes": 64,
+      "replies": 4,
+      "reposts": 12
+    },
+    {
+      "date": "2026-12-23",
+      "impressions": 7777,
+      "engagements": 101,
+      "bookmarks": 26,
+      "follows": 5,
+      "unfollows": 2,
+      "profile": 15,
+      "likes": 42,
+      "replies": 2,
+      "reposts": 14
+    },
+    {
+      "date": "2026-12-24",
+      "impressions": 7035,
+      "engagements": 88,
+      "bookmarks": 8,
+      "follows": 4,
+      "unfollows": 3,
+      "profile": 11,
+      "likes": 51,
+      "replies": 2,
+      "reposts": 13
+    },
+    {
+      "date": "2026-12-25",
+      "impressions": 8205,
+      "engagements": 109,
+      "bookmarks": 26,
+      "follows": 5,
+      "unfollows": 2,
+      "profile": 13,
+      "likes": 55,
+      "replies": 1,
+      "reposts": 13
+    },
+    {
+      "date": "2026-12-26",
+      "impressions": 17308,
+      "engagements": 248,
+      "bookmarks": 69,
+      "follows": 13,
+      "unfollows": 0,
+      "profile": 23,
+      "likes": 118,
+      "replies": 2,
+      "reposts": 21
+    },
+    {
+      "date": "2026-12-27",
+      "impressions": 9844,
+      "engagements": 123,
+      "bookmarks": 16,
+      "follows": 10,
+      "unfollows": 4,
+      "profile": 20,
+      "likes": 67,
+      "replies": 1,
+      "reposts": 18
+    },
+    {
+      "date": "2026-12-28",
+      "impressions": 5606,
+      "engagements": 88,
+      "bookmarks": 10,
+      "follows": 6,
+      "unfollows": 0,
+      "profile": 14,
+      "likes": 46,
+      "replies": 2,
+      "reposts": 14
+    },
+    {
+      "date": "2026-12-29",
+      "impressions": 9999,
+      "engagements": 122,
+      "bookmarks": 19,
+      "follows": 4,
+      "unfollows": 3,
+      "profile": 18,
+      "likes": 65,
+      "replies": 2,
+      "reposts": 16
+    },
+    {
+      "date": "2026-12-30",
+      "impressions": 21378,
+      "engagements": 277,
+      "bookmarks": 87,
+      "follows": 10,
+      "unfollows": 0,
+      "profile": 29,
+      "likes": 130,
+      "replies": 2,
+      "reposts": 18
+    },
+    {
+      "date": "2026-12-31",
+      "impressions": 55844,
+      "engagements": 503,
+      "bookmarks": 198,
+      "follows": 21,
+      "unfollows": 3,
+      "profile": 46,
+      "likes": 213,
+      "replies": 4,
+      "reposts": 26
+    }
+  ],
+  "nextAction": "絵コンテ→完成映像→4手順を1投稿にし、保存/表示1,000回で検証する。",
+  "notes": [
+    "12月31/31日、11月30/30日を取得。12月471,124表示・保存1,204件・新規フォロー240件。",
+    "11月比は表示-13.1%、保存-33.5%、新規フォロー-28.4%。月の日数は異なる。",
+    "投稿別151件は取得時点累積値。日別実績と合算せず、公開後の経過時間も異なる。"
+  ],
+  "insights": {
+    "observations": [
+      {
+        "title": "表示以上に保存が減少",
+        "detail": "日別の保存/表示は11月0.334%から12月0.256%に低下。同期間イベント比であり利用者転換率ではない。",
+        "sources": []
+      },
+      {
+        "title": "手順と条件差が見える投稿が保存上位",
+        "detail": "絵コンテ4ステップは306件/75,837表示、指示比較は228件/38,264表示。累積の選抜例で全投稿平均ではない。",
+        "sources": [
+          "https://x.com/muku_sns/status/2133038768693338507",
+          "https://x.com/muku_sns/status/2138278175105007768"
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "title": "再現手順が保存の理由になった可能性",
+        "detail": "題材・露出期間・配信差があり、手順追加を増加原因とは断定しない。",
+        "sources": []
+      }
+    ],
+    "experiments": [
+      {
+        "title": "絵コンテと完成映像を並べる",
+        "detail": "オリジナル部活アニメの冒頭に絵コンテ→完成の差、本文に4手順。近い題材の完成映像だけの投稿と公開48時間後で比較。",
+        "sources": [],
+        "metric": "保存/表示1,000回"
+      }
+    ]
+  },
+  "competitorResearch": {
+    "observedAt": "2027-01-01T00:36:16.409Z",
+    "summary": "画像の定番シリーズと短編の連載を選抜。連続性は借りつつ、本人のオリジナルキャラと具体手順で実験する。",
+    "scope": "2026年12月・非アダルトAI画像/動画の個人クリエイター",
+    "findings": [
+      "同作者の朝シリーズは12/31が保存22件、12/30が19件。保存の低い側は表示・いいねが高く、単一の「勝ち型」とは言えない。",
+      "短編連載は同じキャラと日常の1場面を題材にし、130話目を公開。連載が反応を生んだ因果は不明。"
+    ],
+    "limitations": "3件の選抜で全投稿平均ではない。アカウント規模と経過時間は揃えていない。Grok追加候補の1/1 JST投稿は対象月外のため除外し、元投稿に引用された12/30をブラウザで追加照合した。形式・構図をコピーせずオリジナル題材で試す。",
+    "examples": [
+      {
+        "author": "LolloSe",
+        "format": "AI画像・朝のシリーズ",
+        "postType": "個人クリエイター",
+        "eligibility": "非アダルトのComfyUIファンアート。公式ではない。",
+        "verification": "元投稿の作者・対象ID・本文・日時・公開指標をX実画面照合。引用先の数字を除外。",
+        "title": "朝のカフェシリーズ：コーヒーの場面",
+        "url": "https://x.com/LolloSe/status/2138396963598918060",
+        "date": "2026-12-31",
+        "summary": "ComfyUIを使ったカフェの朝シリーズ。前回から続く短い場面とキャラの台詞を添えた作品紹介。",
+        "takeaway": "自作キャラと定番の場面を用意し、前回からの小さな変化を見せる。",
+        "views": 1646,
+        "likes": 178,
+        "bookmarks": 22,
+        "observedAt": "2027-01-01T00:36:05.006Z"
+      },
+      {
+        "author": "LolloSe",
+        "format": "AI画像・朝のシリーズ",
+        "postType": "個人クリエイター",
+        "eligibility": "非アダルトのComfyUIファンアート。公式ではない。",
+        "verification": "元投稿の作者・対象ID・本文・日時・公開指標をX実画面照合。引用先の数字を除外。",
+        "title": "同作者の保存が低い側：前日のカフェ場面",
+        "url": "https://x.com/LolloSe/status/2138034575817453596",
+        "date": "2026-12-30",
+        "summary": "同じ朝のカフェシリーズで別キャラの場面。保存19件と低い一方、表示2,822回・いいね214件は比較例より多い。",
+        "takeaway": "いいねと保存は別指標。連載は保存率だけでなく反応の目的を決めて検証する。",
+        "views": 2822,
+        "likes": 214,
+        "bookmarks": 19,
+        "observedAt": "2027-01-01T00:36:16.409Z"
+      },
+      {
+        "author": "dave392750",
+        "title": "日常の30秒短編・ゆあちゃん第130話",
+        "url": "https://x.com/dave392750/status/2136967200003232042",
+        "date": "2026-12-27",
+        "summary": "大掃除の窓ふきを題材にしたオリジナル連載。PixVerse V7映像とSuno音楽の利用を作者が記載。",
+        "takeaway": "身近な1場面で自作キャラの連載を設計。再現手順は別途具体化する。",
+        "views": 1759,
+        "likes": 94,
+        "bookmarks": 8,
+        "observedAt": "2027-01-01T00:35:15.629Z",
+        "format": "30秒AI動画",
+        "postType": "個人クリエイター・CPP表記あり",
+        "eligibility": "非アダルトのオリジナル短編。公式アカウントではない。",
+        "verification": "元投稿ID・作者・12/27 JST日時・公開指標をX実画面照合。引用された129話の数字は除外。"
+      }
+    ]
+  },
+  "postCount": 151,
+  "topPosts": [
+    {
+      "date": "2026-12-16",
+      "text": "AIだけで「手描きのスポーツアニメ」を30秒作りました🏀⚡いちばん効いたのは【絵コンテ】。1コマずつ1枚絵で描かせると、イラストの質を落とさないまま カット割りまで決められるんです😳 ▼作り方はこの4ステップ ①キャラ → Midjourney v9 ②キャラシート → Nano Banana 3 ③絵コンテ →",
+      "url": "https://x.com/muku_sns/status/2133038768693338507",
+      "impressions": 75837,
+      "bookmarks": 306,
+      "follows": 21,
+      "likes": 298,
+      "replies": 9,
+      "reposts": 37
+    },
+    {
+      "date": "2026-12-30",
+      "text": "動画生成いらんやんけ.... 同じClaude Opus 5.6です。 変えたのは、指示の書き方だけ🦊 左：1行だけ「…リアルにして。」 右：映画監督みたいに、約5,000字 右に書いたのは、たとえば ・屋根の雪は40〜70cm ・灯りの色は2200〜2700K ・蓑のわらは1本ずつ、何千本も",
+      "url": "https://x.com/muku_sns/status/2138278175105007768",
+      "impressions": 38264,
+      "bookmarks": 228,
+      "follows": 9,
+      "likes": 242,
+      "replies": 0,
+      "reposts": 17
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Seedance 2.6に、15秒のバスケアニメを作らせてみました🏀⚡ 左が12/16に作ったKling 4.5、右がSeedance 2.6。 秒割りのプロンプトは同じです😳 ▼Seedance 2.6の作り方 ①主人公 → niji 7でオリジナルキャラを作る ②キャラシート → Midjourney v9 ③動画 →",
+      "url": "https://x.com/muku_sns/status/2134456165379842379",
+      "impressions": 26690,
+      "bookmarks": 79,
+      "follows": 7,
+      "likes": 85,
+      "replies": 7,
+      "reposts": 9
+    },
+    {
+      "date": "2026-12-25",
+      "text": "え、待って。この子、絵じゃなくて3Dです😳 作ったのはOpus 5.6。 渡したのは、キャラの絵4枚だけ。 3D素材なし。3D生成AIもなし。 中身はぜんぶPythonのコード（1,458行）🤖 しかも、横と後ろの絵まで渡すと フードの形や袖の線まで、元の絵に近づきます✨ 自作キャラがいる人、",
+      "url": "https://x.com/muku_sns/status/2136447353607626998",
+      "impressions": 7921,
+      "bookmarks": 72,
+      "follows": 0,
+      "likes": 79,
+      "replies": 0,
+      "reposts": 7
+    },
+    {
+      "date": "2026-12-15",
+      "text": "x.com/i/article/2132…",
+      "url": "https://x.com/muku_sns/status/2132985488839729602",
+      "impressions": 58216,
+      "bookmarks": 33,
+      "follows": 4,
+      "likes": 24,
+      "replies": 3,
+      "reposts": 6
+    }
+  ]
+}
