@@ -1,0 +1,560 @@
+{
+  "id": "mukuax-monthly-2026-12-01",
+  "kind": "monthly",
+  "account": "mukuax",
+  "start": "2026-12-01",
+  "end": "2026-12-31",
+  "measurementBasis": "daily-activity",
+  "contentOnly": false,
+  "postTotals": null,
+  "sourceLimitations": null,
+  "calendarEnd": "2026-12-31",
+  "calendarExpectedDays": 31,
+  "acquiredAt": "2027-01-01T00:32:29.984Z",
+  "days": 31,
+  "expectedDays": 31,
+  "provisional": false,
+  "totals": {
+    "impressions": 86593,
+    "engagements": 1342,
+    "bookmarks": 181,
+    "follows": 60,
+    "unfollows": 7,
+    "profile": 174,
+    "likes": 680,
+    "replies": 19,
+    "reposts": 262
+  },
+  "previous": {
+    "start": "2026-11-01",
+    "end": "2026-11-30",
+    "days": 30,
+    "totals": {
+      "impressions": 16673,
+      "engagements": 406,
+      "bookmarks": 15,
+      "follows": 27,
+      "unfollows": 0,
+      "profile": 61,
+      "likes": 220,
+      "replies": 9,
+      "reposts": 99
+    }
+  },
+  "matchedComparison": null,
+  "dailySeries": [
+    {
+      "date": "2026-12-01",
+      "impressions": 1388,
+      "engagements": 28,
+      "bookmarks": 2,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 3,
+      "likes": 17,
+      "replies": 1,
+      "reposts": 4
+    },
+    {
+      "date": "2026-12-02",
+      "impressions": 2206,
+      "engagements": 37,
+      "bookmarks": 5,
+      "follows": 1,
+      "unfollows": 0,
+      "profile": 5,
+      "likes": 16,
+      "replies": 1,
+      "reposts": 10
+    },
+    {
+      "date": "2026-12-03",
+      "impressions": 937,
+      "engagements": 27,
+      "bookmarks": 1,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 2,
+      "likes": 16,
+      "replies": 2,
+      "reposts": 5
+    },
+    {
+      "date": "2026-12-04",
+      "impressions": 1965,
+      "engagements": 32,
+      "bookmarks": 0,
+      "follows": 2,
+      "unfollows": 0,
+      "profile": 3,
+      "likes": 21,
+      "replies": 0,
+      "reposts": 8
+    },
+    {
+      "date": "2026-12-05",
+      "impressions": 4927,
+      "engagements": 64,
+      "bookmarks": 9,
+      "follows": 3,
+      "unfollows": 1,
+      "profile": 10,
+      "likes": 30,
+      "replies": 0,
+      "reposts": 14
+    },
+    {
+      "date": "2026-12-06",
+      "impressions": 2979,
+      "engagements": 63,
+      "bookmarks": 12,
+      "follows": 1,
+      "unfollows": 0,
+      "profile": 4,
+      "likes": 34,
+      "replies": 2,
+      "reposts": 10
+    },
+    {
+      "date": "2026-12-07",
+      "impressions": 6389,
+      "engagements": 61,
+      "bookmarks": 4,
+      "follows": 1,
+      "unfollows": 0,
+      "profile": 9,
+      "likes": 34,
+      "replies": 0,
+      "reposts": 14
+    },
+    {
+      "date": "2026-12-08",
+      "impressions": 8662,
+      "engagements": 103,
+      "bookmarks": 24,
+      "follows": 6,
+      "unfollows": 0,
+      "profile": 10,
+      "likes": 49,
+      "replies": 0,
+      "reposts": 14
+    },
+    {
+      "date": "2026-12-09",
+      "impressions": 4315,
+      "engagements": 68,
+      "bookmarks": 17,
+      "follows": 4,
+      "unfollows": 1,
+      "profile": 10,
+      "likes": 29,
+      "replies": 0,
+      "reposts": 10
+    },
+    {
+      "date": "2026-12-10",
+      "impressions": 6551,
+      "engagements": 97,
+      "bookmarks": 29,
+      "follows": 14,
+      "unfollows": 2,
+      "profile": 16,
+      "likes": 40,
+      "replies": 1,
+      "reposts": 7
+    },
+    {
+      "date": "2026-12-11",
+      "impressions": 3409,
+      "engagements": 50,
+      "bookmarks": 9,
+      "follows": 2,
+      "unfollows": 0,
+      "profile": 10,
+      "likes": 21,
+      "replies": 0,
+      "reposts": 10
+    },
+    {
+      "date": "2026-12-12",
+      "impressions": 7911,
+      "engagements": 110,
+      "bookmarks": 21,
+      "follows": 8,
+      "unfollows": 2,
+      "profile": 17,
+      "likes": 51,
+      "replies": 0,
+      "reposts": 19
+    },
+    {
+      "date": "2026-12-13",
+      "impressions": 6575,
+      "engagements": 103,
+      "bookmarks": 27,
+      "follows": 9,
+      "unfollows": 0,
+      "profile": 20,
+      "likes": 45,
+      "replies": 0,
+      "reposts": 7
+    },
+    {
+      "date": "2026-12-14",
+      "impressions": 3106,
+      "engagements": 51,
+      "bookmarks": 0,
+      "follows": 2,
+      "unfollows": 0,
+      "profile": 9,
+      "likes": 28,
+      "replies": 1,
+      "reposts": 13
+    },
+    {
+      "date": "2026-12-15",
+      "impressions": 913,
+      "engagements": 13,
+      "bookmarks": 1,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 1,
+      "likes": 7,
+      "replies": 1,
+      "reposts": 3
+    },
+    {
+      "date": "2026-12-16",
+      "impressions": 1510,
+      "engagements": 23,
+      "bookmarks": 0,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 3,
+      "likes": 13,
+      "replies": 0,
+      "reposts": 6
+    },
+    {
+      "date": "2026-12-17",
+      "impressions": 1862,
+      "engagements": 50,
+      "bookmarks": 5,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 3,
+      "likes": 28,
+      "replies": 3,
+      "reposts": 11
+    },
+    {
+      "date": "2026-12-18",
+      "impressions": 1838,
+      "engagements": 34,
+      "bookmarks": 2,
+      "follows": 1,
+      "unfollows": 1,
+      "profile": 7,
+      "likes": 18,
+      "replies": 0,
+      "reposts": 6
+    },
+    {
+      "date": "2026-12-19",
+      "impressions": 975,
+      "engagements": 18,
+      "bookmarks": 1,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 6,
+      "likes": 6,
+      "replies": 0,
+      "reposts": 4
+    },
+    {
+      "date": "2026-12-20",
+      "impressions": 2227,
+      "engagements": 46,
+      "bookmarks": 4,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 4,
+      "likes": 28,
+      "replies": 1,
+      "reposts": 9
+    },
+    {
+      "date": "2026-12-21",
+      "impressions": 3496,
+      "engagements": 51,
+      "bookmarks": 5,
+      "follows": 1,
+      "unfollows": 0,
+      "profile": 6,
+      "likes": 27,
+      "replies": 1,
+      "reposts": 12
+    },
+    {
+      "date": "2026-12-22",
+      "impressions": 792,
+      "engagements": 11,
+      "bookmarks": 0,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 1,
+      "likes": 7,
+      "replies": 0,
+      "reposts": 3
+    },
+    {
+      "date": "2026-12-23",
+      "impressions": 1170,
+      "engagements": 23,
+      "bookmarks": 0,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 1,
+      "likes": 15,
+      "replies": 0,
+      "reposts": 7
+    },
+    {
+      "date": "2026-12-24",
+      "impressions": 2310,
+      "engagements": 47,
+      "bookmarks": 1,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 2,
+      "likes": 28,
+      "replies": 1,
+      "reposts": 15
+    },
+    {
+      "date": "2026-12-25",
+      "impressions": 2506,
+      "engagements": 35,
+      "bookmarks": 1,
+      "follows": 3,
+      "unfollows": 0,
+      "profile": 4,
+      "likes": 18,
+      "replies": 2,
+      "reposts": 10
+    },
+    {
+      "date": "2026-12-26",
+      "impressions": 1460,
+      "engagements": 20,
+      "bookmarks": 0,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 1,
+      "likes": 12,
+      "replies": 0,
+      "reposts": 7
+    },
+    {
+      "date": "2026-12-27",
+      "impressions": 811,
+      "engagements": 15,
+      "bookmarks": 0,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 3,
+      "likes": 8,
+      "replies": 0,
+      "reposts": 4
+    },
+    {
+      "date": "2026-12-28",
+      "impressions": 1154,
+      "engagements": 22,
+      "bookmarks": 0,
+      "follows": 2,
+      "unfollows": 0,
+      "profile": 1,
+      "likes": 12,
+      "replies": 1,
+      "reposts": 8
+    },
+    {
+      "date": "2026-12-29",
+      "impressions": 1491,
+      "engagements": 24,
+      "bookmarks": 1,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 1,
+      "likes": 14,
+      "replies": 1,
+      "reposts": 7
+    },
+    {
+      "date": "2026-12-30",
+      "impressions": 255,
+      "engagements": 3,
+      "bookmarks": 0,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 0,
+      "likes": 1,
+      "replies": 0,
+      "reposts": 2
+    },
+    {
+      "date": "2026-12-31",
+      "impressions": 503,
+      "engagements": 13,
+      "bookmarks": 0,
+      "follows": 0,
+      "unfollows": 0,
+      "profile": 2,
+      "likes": 7,
+      "replies": 0,
+      "reposts": 3
+    }
+  ],
+  "nextAction": "架空データで根拠へ戻れる業務ツールを1本作り、操作→用途→人の確認を見せる。",
+  "notes": [
+    "12月31/31日、11月30/30日を取得。12月86,593表示・保存181件・新規フォロー60件。",
+    "11月比は表示+419.4%、保存15→181件、フォロー27→60件。ただし11月の投稿CSVは11/20からで基数が小さい。",
+    "投稿別79件は取得時点累積値。日別活動や同経過時間の比較ではない。"
+  ],
+  "insights": {
+    "observations": [
+      {
+        "title": "12月は到達・保存が増加",
+        "detail": "日別表示16,673→86,593、保存15→181。11月と運用期間や基数が異なるため成長因果とはしない。",
+        "sources": []
+      },
+      {
+        "title": "実務の確認工程が保存上位",
+        "detail": "問い合わせの動く図34件、FAQチェック30件、根拠へ戻れる週次表29件。累積値で全投稿の平均ではない。",
+        "sources": [
+          "https://x.com/mukuax/status/2130242176470893012",
+          "https://x.com/mukuax/status/2131763941940556140",
+          "https://x.com/mukuax/status/2130667350387261715"
+        ]
+      }
+    ],
+    "hypotheses": [
+      {
+        "title": "仕事での確認用途が保存につながった可能性",
+        "detail": "架空データ・根拠への遷移・人が確認する境界が再利用を想像しやすくした可能性。露出差などは未統制。",
+        "sources": []
+      }
+    ],
+    "experiments": [
+      {
+        "title": "空欄を0扱いしない社内集計ツール",
+        "detail": "架空6行で集計値→元の行へ戻る20秒デモ。用途・作らない機能・人の最終確認を記載。同種の静止画紹介と公開48時間後で比較。",
+        "sources": [],
+        "metric": "保存/表示1,000回・投稿からのフォロー（取得可能時のみ）"
+      }
+    ]
+  },
+  "competitorResearch": {
+    "observedAt": "2027-01-01T00:35:41.242Z",
+    "summary": "同じ作者のツール公開と制作実況を選抜比較。ツールの用途・入口・制限の明示が参考になる。",
+    "scope": "2026年12月・AIを用いたWeb/3D実務の個人制作",
+    "findings": [
+      "Oshibana 2D公開は保存3,330件、同作者のThree.js制作実況は99件。どちらも制作例だが形式・投稿経過時間が異なる。",
+      "用途→入れる物→出る物→制限という説明順を、架空データの業務ツール紹介で試す。"
+    ],
+    "limitations": "2件の選抜で全投稿平均ではない。同作者でも露出期間・テーマは不一致。対象のアカウント規模と自アカウント規模は揃えておらず、保存数の単純な目標転用はしない。",
+    "examples": [
+      {
+        "author": "studio_yebisu",
+        "format": "動画付き制作紹介",
+        "postType": "個人クリエイター",
+        "eligibility": "非アダルト・本人の制作事例。公式ではない。",
+        "verification": "対象IDの元投稿本文・日時・公開指標をX実画面照合。引用内の公式投稿の数字は除外。制作時間や性能は作者申告で未追試。",
+        "title": "VRMを動く2DにするOshibana 2D公開",
+        "url": "https://x.com/studio_yebisu/status/2138603543200436426",
+        "date": "2026-12-31",
+        "summary": "VRMを入力して動く2Dモデルにする個人制作ツールを公開。コード等にAI利用と記載。入力、成果物、首の角度や動作確認環境の制限を説明。",
+        "takeaway": "完成画だけでなく、入力と出力を並べ、対応範囲を短く明示する。",
+        "views": 189349,
+        "likes": 2649,
+        "bookmarks": 3330,
+        "observedAt": "2027-01-01T00:35:30.551Z"
+      },
+      {
+        "author": "studio_yebisu",
+        "format": "動画付き制作紹介",
+        "postType": "個人クリエイター",
+        "eligibility": "非アダルト・本人の制作事例。公式ではない。",
+        "verification": "対象IDの元投稿本文・日時・公開指標をX実画面照合。引用内の公式投稿の数字は除外。制作時間や性能は作者申告で未追試。",
+        "title": "同作者の低反応側：Three.js制作実況",
+        "url": "https://x.com/studio_yebisu/status/2135232298434126133",
+        "date": "2026-12-22",
+        "summary": "60秒のコード製3D映像を紹介し、監督・職人モデルの分担と費用を本人が報告。比較対象より9日古く、低反応側も4.1万表示。",
+        "takeaway": "制作体制の詳細だけの紹介と、使える道具の紹介を分けて検証する。",
+        "views": 41810,
+        "likes": 161,
+        "bookmarks": 99,
+        "observedAt": "2027-01-01T00:35:41.242Z"
+      }
+    ]
+  },
+  "postCount": 79,
+  "topPosts": [
+    {
+      "date": "2026-12-08",
+      "text": "手が止まった。Geminiで問い合わせの流れを動く図に🤖架空の3種類の問い合わせで、社内の引き継ぎを説明する画面を作りました。 種類を選ぶ → 人が内容を確認 → 担当へ表示。 「次へ」で1段階ずつ、経路と説明が変わります。 頼むときは【問い合わせの種類・担当・動かし方・作らない機能】まで。",
+      "url": "https://x.com/mukuax/status/2130242176470893012",
+      "impressions": 17034,
+      "bookmarks": 34,
+      "follows": 5,
+      "likes": 38,
+      "replies": 0,
+      "reposts": 6
+    },
+    {
+      "date": "2026-12-12",
+      "text": "気づいてしまった。Geminiで「FAQ 取り込み前チェック」の単一HTMLを作ってみたら、教育・総務の相談ツールほど、AIに任せない固定ルールがしっくりきます。",
+      "url": "https://x.com/mukuax/status/2131763941940556140",
+      "impressions": 3611,
+      "bookmarks": 30,
+      "follows": 2,
+      "likes": 37,
+      "replies": 0,
+      "reposts": 3
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Geminiで、数字から根拠へ戻れる週次表。メモ推奨です📝 架空6行のデータだけを使い、部署別の金額や棒グラフを押すと該当行とセル番地（C2等）を強調表示。空欄C5は0や推測値にせず「未入力1件」、B営業は「入力済分」と明示し、社内週次報告の確認用叩き台として組んでいます。",
+      "url": "https://x.com/mukuax/status/2130667350387261715",
+      "impressions": 3468,
+      "bookmarks": 29,
+      "follows": 3,
+      "likes": 34,
+      "replies": 0,
+      "reposts": 3
+    },
+    {
+      "date": "2026-12-05",
+      "text": "気づいてしまった。Geminiの資料は「直せる形」で頼む😳架空の新人研修で、文字と図形を編集できる小ツールを作ってみました🤖 見出しを直す → 手順を直す → 配色を変える → SVG保存。 実ブラウザをスクリプトで操作した画面録画です👇 コツは「スライド作って」だけでなく、",
+      "url": "https://x.com/mukuax/status/2129140355199303858",
+      "impressions": 3870,
+      "bookmarks": 17,
+      "follows": 1,
+      "likes": 26,
+      "replies": 0,
+      "reposts": 6
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Geminiで「3ステップの接続ガイド」を作ってみました😳会議室で『ケーブルをつないだのに映らない…』 新人研修でも、よくある場面ですよね。 そこで今回は、 ① ケーブルをつなぐ ② 入力を切り替える ③ テスト画面を表示する この流れを、操作しながら確認できるHTMLにしてみました👇",
+      "url": "https://x.com/mukuax/status/2131022508052852887",
+      "impressions": 1027,
+      "bookmarks": 6,
+      "follows": 2,
+      "likes": 14,
+      "replies": 1,
+      "reposts": 2
+    }
+  ]
+}
